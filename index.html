@@ -6,7 +6,7 @@
 <title>Propuestas de diseño · Masterclass Paola Albán</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&family=Anton&family=Cormorant+Garamond:ital,wght@1,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Libre+Caslon+Display&family=Outfit:wght@800&family=Bodoni+Moda:ital,wght@1,500&display=swap">
 <style>
 :root{--bg:#0B0B0D;--card:#141418;--line:rgba(255,255,255,.09);--text:#E5E7EB;--muted:#9CA3AF;--white:#fff;--gold:#D6B25E;color-scheme:dark}
 *{box-sizing:border-box}
@@ -22,17 +22,19 @@ header p{max-width:62ch;color:var(--muted);margin:0}
 .prev{aspect-ratio:4/3;position:relative;overflow:hidden;display:grid;align-content:end;padding:22px}
 .prev img{position:absolute;right:0;bottom:0;height:100%;width:60%;object-fit:cover;object-position:top}
 .prev .t{position:relative;z-index:1;line-height:.9}
-.a .prev{background:radial-gradient(60% 60% at 10% 100%,rgba(255,95,109,.35),transparent 70%),#0A1424}
+.a .prev{background:linear-gradient(180deg,#0B1F3A,#12294A)}
 .a .prev img{-webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%)}
-.a .t{font-family:"Playfair Display",serif;font-style:italic;font-size:2.6rem;background:linear-gradient(100deg,#FF5F6D,#FF8A5C 40%,#FFC371);-webkit-background-clip:text;background-clip:text;color:transparent}
-.b .prev{background:#041510}
-.b .prev img{-webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%)}
-.b .t{font-family:Anton,Impact,sans-serif;font-size:3.6rem;text-transform:uppercase;background:linear-gradient(180deg,#F4FFD0,#D4FF6A 40%,#B4F03A 72%,#86D61E);-webkit-background-clip:text;background-clip:text;color:transparent}
-.b .prev::before{content:"MASTERCLASS EN VIVO ★ 13 FEB 2027 ★ ZOOM ★";position:absolute;top:0;left:0;right:0;background:#C4FF4D;color:#041510;font-family:Anton,sans-serif;font-size:.8rem;padding:5px 12px;white-space:nowrap;overflow:hidden}
-.c .prev{background:#F5EFE6}
-.c .prev img{width:42%;height:82%;right:22px;border-radius:999px 999px 0 0;box-shadow:0 0 0 1px rgba(192,96,58,.5);background:#1E2A22}
-.c .t{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2.8rem;color:#1E2A22}
-.c .t i{color:#C0603A}
+.a .t{font-family:"Libre Caslon Display",Georgia,serif;font-size:2.4rem;color:#fff}
+.a .mini{position:absolute;left:22px;top:20px;z-index:1;background:#fff;color:#0B1F3A;font-size:.72rem;font-weight:700;padding:6px 10px;border-radius:6px}
+.b .prev{background:#EFEBE3;padding:14px;display:grid;grid-template-columns:1.3fr 1fr;gap:8px;align-content:stretch}
+.b .t{grid-column:1;grid-row:1;background:#0F4C3A;color:#fff;border-radius:14px;padding:16px;font-family:Outfit,sans-serif;font-weight:800;font-size:1.7rem;line-height:1;display:flex;align-items:flex-end}
+.b .bt{grid-column:2;grid-row:1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.b .bt i{border-radius:12px;background:#fff}.b .bt i:nth-child(2){background:#B8935A}.b .bt i:nth-child(3){background:#CFE6DC}.b .bt i:nth-child(4){background:#0B3A2D}
+.c .prev{background:#F7F3EE;padding:0}
+.c .half{position:absolute;inset:0 50% 0 0;background:#6B1E2E}
+.c .prev img{width:50%}
+.c .t{position:absolute;left:18px;bottom:20px;font-family:"Bodoni Moda",serif;font-size:2.2rem;color:#fff}
+.c .t i{color:#E2B79C}
 .body{padding:22px 22px 24px;display:grid;gap:10px;flex:1;align-content:start}
 .body h2{margin:0;font-size:1.3rem;color:var(--white)}
 .body h2 small{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
@@ -51,21 +53,21 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-size:.8rem;color
 <header class="wrap">
   <div class="k">Masterclass · Invierte, Transforma y Gana</div>
   <h1>Tres direcciones de diseño para su nueva landing</h1>
-  <p>Las tres conservan el contenido y el orden de su maqueta. Cada una tiene su propia paleta y una herramienta interactiva distinta para que los visitantes participen, no solo lean. Ábranlas en computadora y en celular, y elijan la que mejor represente a Paola. También podemos combinar elementos de varias.</p>
+  <p>Las tres conservan el contenido y el orden de su maqueta. Cada una tiene una estructura, una paleta ejecutiva y una herramienta interactiva distintas, para que los visitantes participen y no solo lean. Ábranlas en computadora y en celular, y elijan la que mejor represente a Paola. También podemos combinar elementos de varias.</p>
 </header>
 <main class="wrap">
   <div class="grid">
     <a class="opt a" href="a.html">
-      <div class="prev"><img src="img/paola-hero.jpg" alt=""><div class="t">Invierte.<br>Transforma.</div></div>
-      <div class="body"><h2><small>Propuesta A</small>Miami Dusk</h2><p>Azul medianoche y atardecer coral, como Miami al caer el sol. Editorial y cinematográfica. Incluye una <b>calculadora interactiva de la Regla del 70%</b>.</p><div class="tags"><span>Cinematográfica</span><span>Calculadora</span><span>Aspiracional</span></div><span class="go">Ver propuesta A</span></div>
+      <div class="prev"><img src="img/paola-hero.jpg" alt=""><div class="t">Invierte,<br>transforma</div><div class="mini">Comienza en 74 : 22 : 06 : 37</div></div>
+      <div class="body"><h2><small>Propuesta A</small>Capital</h2><p>Azul marino ejecutivo con dorado discreto, como una firma de inversión. Reserva directa en el inicio, <b>precios en tabla comparativa</b>, temario en línea de tiempo y <b>calculadora de la Regla del 70%</b>.</p><div class="tags"><span>Corporativa</span><span>Confianza</span><span>Calculadora</span></div><span class="go">Ver propuesta A</span></div>
     </a>
     <a class="opt b" href="b.html">
-      <div class="prev"><img src="img/paola-proof.jpg" alt=""><div class="t">Invierte</div></div>
-      <div class="body"><h2><small>Propuesta B</small>Cashflow</h2><p>Verde bosque y lima eléctrico: dinero, crecimiento y energía de evento en vivo. Títulos enormes, boletos y un <b>quiz "¿Qué estrategia es para ti?"</b>.</p><div class="tags"><span>Impacto</span><span>Quiz</span><span>Urgencia</span></div><span class="go">Ver propuesta B</span></div>
+      <div class="prev"><div class="bt"><i></i><i></i><i></i><i></i></div><div class="t">Invierte, transforma y gana.</div></div>
+      <div class="body"><h2><small>Propuesta B</small>Esmeralda</h2><p>Verde esmeralda, arena y latón. Diseño en <b>mosaicos tipo app</b>, moderno y ordenado: cada bloque es una tarjeta. Incluye un <b>quiz "¿Qué estrategia es para ti?"</b>.</p><div class="tags"><span>Moderna</span><span>Bento</span><span>Quiz</span></div><span class="go">Ver propuesta B</span></div>
     </a>
     <a class="opt c" href="c.html">
-      <div class="prev"><img src="img/paola-why.jpg" alt=""><div class="t">Invierte,<br><i>transforma</i></div></div>
-      <div class="body"><h2><small>Propuesta C</small>Casa Terracota</h2><p>Marfil, verde olivo y terracota: cálida como un hogar, refinada como una invitación. Arcos y un <b>explorador del temario</b> que filtra por tu situación.</p><div class="tags"><span>Cálida</span><span>Explorador</span><span>Confianza</span></div><span class="go">Ver propuesta C</span></div>
+      <div class="prev"><div class="half"></div><img src="img/paola-hero.jpg" alt=""><div class="t">Invierte,<br><i>transforma</i></div></div>
+      <div class="body"><h2><small>Propuesta C</small>Burdeos</h2><p>Marfil, burdeos y oro rosado. Estilo revista: <b>la historia se cuenta en capítulos</b> con una foto que cambia al bajar, y el <b>temario se desliza con filtros</b> según tu situación.</p><div class="tags"><span>Editorial</span><span>Storytelling</span><span>Filtros</span></div><span class="go">Ver propuesta C</span></div>
     </a>
   </div>
   <div class="base"><p>Versión base, hecha sobre la maqueta original, para comparar.</p><a href="base.html">Ver versión base →</a></div>

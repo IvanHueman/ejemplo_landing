@@ -3,416 +3,400 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Propuesta A · Miami Dusk | Invierte, Transforma y Gana</title>
+<title>Propuesta A · Capital | Invierte, Transforma y Gana</title>
 <meta name="description" content="Masterclass en vivo de Paola Albán: invierte en bienes raíces en Estados Unidos. 13 de febrero de 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-/* Miami Dusk: azul medianoche y atardecer coral. Serif editorial, fotos a sangre, calculadora interactiva. */
+/* Capital: firma de inversión. Azul marino + blanco + dorado discreto. Reserva en el hero, tabla comparativa, línea de tiempo. */
 :root{
-  --bg:#0A1424; --bg2:#0E1B30; --card:#13233C; --line:rgba(255,138,92,.3); --line2:rgba(255,255,255,.09);
-  --gold:#FF8A5C; --gold2:#FFC58A; --white:#fff; --text:#E3E8F2; --muted:#93A0B8;
-  --metal:linear-gradient(100deg,#FF5F6D 0%,#FF8A5C 40%,#FFC371 100%);
-  --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
-  color-scheme:dark;
+  --navy:#0B1F3A; --navy2:#12294A; --navy3:#1C3A63; --page:#F4F6FA; --white:#fff;
+  --ink:#0F172A; --slate:#475569; --muted:#64748B; --line:#E2E8F0; --nline:rgba(255,255,255,.12);
+  --gold:#C8A45D; --gold2:#E3CB91; --goldd:#A8873F;
+  --serif:"Libre Caslon Display",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--serif);color:var(--white);margin:0;font-weight:700;line-height:1.05;text-wrap:balance}
-h2{font-size:clamp(2.4rem,5vw,4rem)}
-em{font-style:italic;font-weight:500;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
-.kicker{display:flex;align-items:center;gap:14px;font-size:.72rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-.kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
-.num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1rem}
-section{padding-block:clamp(80px,11vw,140px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:58px;padding:0 34px;border-radius:999px;background:var(--metal);background-size:200% 100%;color:#1a0f0a;font-weight:800;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:background-position .6s,transform .3s,box-shadow .3s;box-shadow:0 14px 40px -14px rgba(255,138,92,.7)}
-.btn:hover{background-position:100% 0;transform:translateY(-2px)}
-.btn::after{content:"→";font-size:1.1rem;transition:transform .3s}.btn:hover::after{transform:translateX(4px)}
-.btn.ghost{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}
-:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+h1,h2,h3{margin:0;color:var(--ink);text-wrap:balance}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+h3{font-size:1.15rem;font-weight:700;line-height:1.3}
+.dark{background:var(--navy);color:#CBD5E1}.dark h1,.dark h2,.dark h3{color:#fff}
+.eyebrow{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--goldd)}
+.dark .eyebrow{color:var(--gold)}
+.g{color:var(--goldd)}.dark .g{color:var(--gold2)}
+section{padding-block:clamp(72px,9vw,120px)}
+.head{max-width:720px;margin-bottom:48px}.head p{color:var(--slate);margin:14px 0 0;font-size:1.05rem}
+.dark .head p{color:#94A3B8}
+.center{text-align:center;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 28px;border-radius:8px;background:var(--gold);color:var(--navy);font-weight:700;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;transition:background .25s,transform .25s,box-shadow .25s;box-shadow:0 8px 24px -10px rgba(200,164,93,.7)}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.navy{background:var(--navy);color:#fff;box-shadow:none}.btn.navy:hover{background:var(--navy3)}
+.btn.out{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.dark .btn.out{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
-
-/* calculadora 70% */
-.calc{background:linear-gradient(180deg,var(--bg2),var(--bg));border-block:1px solid var(--line2)}
-.calc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
-.calc-box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;gap:26px;box-shadow:0 40px 80px -40px rgba(255,95,109,.35)}
-.field label{display:flex;justify-content:space-between;font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.field output{font-family:var(--serif);font-size:1.5rem;color:var(--white);text-transform:none;letter-spacing:0}
-.field input{width:100%;margin-top:12px;accent-color:#FF8A5C;height:6px}
-.result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.result div{background:rgba(255,138,92,.08);border:1px solid var(--line);border-radius:14px;padding:18px}
-.result small{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.result b{display:block;font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;font-weight:700;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
-.result div:first-child{grid-column:1/-1}
-.bar{height:12px;border-radius:99px;overflow:hidden;display:flex;background:rgba(255,255,255,.06)}
-.bar i{display:block;height:100%;transition:width .4s}
-.bar .o{background:linear-gradient(90deg,#FF5F6D,#FF8A5C)}.bar .r{background:#5B7FB8}.bar .m{background:#FFC371}
-.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.78rem;color:var(--muted)}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
-.disc{font-size:.76rem;color:var(--muted);margin:0}
-@media(max-width:860px){.calc-grid{grid-template-columns:1fr;gap:40px}.calc-box{padding:24px}}
-
-/* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
-.nav.solid{background:rgba(10,20,36,.85);backdrop-filter:blur(14px);border-color:var(--line2)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--gold2);text-decoration:none}
-.nav-cd{display:flex;gap:18px;font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.nav-cd b{color:var(--white);font-weight:700;font-size:.95rem;margin-right:3px}
-@media(max-width:760px){.nav-cd{display:none}}
+/* barra */
+.util{background:var(--navy);color:#CBD5E1;font-size:.8rem}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;height:40px}
+.util b{color:#fff;font-variant-numeric:tabular-nums}
+.util .live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#22C55E;margin-right:8px;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:var(--serif);font-size:1.5rem;color:var(--navy);text-decoration:none}
+.logo small{font-family:var(--sans);font-size:.62rem;letter-spacing:.2em;color:var(--goldd);display:block;margin-top:-4px}
+.nav nav{display:flex;gap:28px;font-size:.9rem;font-weight:500;color:var(--slate)}
+.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--navy)}
+.nav .btn{height:44px;padding:0 20px;font-size:.85rem}
+@media(max-width:860px){.nav nav{display:none}.util .hide{display:none}}
 
 /* hero */
-.hero{position:relative;min-height:min(900px,100svh);display:grid;align-items:end;padding:120px 0 64px;overflow:hidden;isolation:isolate}
-.hero-img{position:absolute;inset:0 0 0 38%;z-index:-2}
-.hero-img img{width:100%;height:100%;object-fit:cover;object-position:60% 15%;animation:kb 18s ease-out both}
-@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(40% 50% at 20% 100%,rgba(255,95,109,.25),transparent 70%),linear-gradient(90deg,var(--bg) 34%,rgba(10,20,36,.7) 55%,rgba(10,20,36,.1) 80%),linear-gradient(0deg,var(--bg),transparent 40%)}
-.hero h1{font-size:clamp(4rem,11vw,9.5rem);font-weight:800;letter-spacing:-.02em;line-height:.9}
-.hero h1 em{display:block;font-weight:500}
-.hero .sub{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);color:var(--white);margin:18px 0 0;font-style:italic}
-.hero p.lede{max-width:44ch;margin:22px 0 34px;color:var(--text);font-size:1.08rem}
-.hero-facts{display:flex;flex-wrap:wrap;gap:0;margin-top:48px;border-top:1px solid var(--line)}
-.hero-facts div{padding:18px 32px 0 0;margin-right:32px;border-right:1px solid var(--line2)}
-.hero-facts div:last-child{border:0}
-.hero-facts small{display:block;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.hero-facts b{font-family:var(--serif);font-size:1.3rem;color:var(--white);font-weight:500}
-.actions{display:flex;flex-wrap:wrap;gap:14px}
-@media(max-width:820px){.hero{min-height:auto;padding-top:96px}.hero-img{inset:0 0 40% 0}.hero::before{background:linear-gradient(0deg,var(--bg) 45%,rgba(10,20,36,.4) 75%,rgba(10,20,36,.2))}.hero .wrap{padding-top:300px}.hero-facts div{padding-right:18px;margin-right:18px}}
+.hero{position:relative;overflow:hidden;padding-block:clamp(56px,7vw,88px) 0}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 85% 20%,rgba(200,164,93,.16),transparent 70%),linear-gradient(180deg,var(--navy),var(--navy2));z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(3rem,6.4vw,5.4rem);color:#fff;margin-top:18px}
+.hero p.lede{color:#CBD5E1;font-size:1.12rem;max-width:46ch;margin:22px 0 28px}
+.checks{list-style:none;padding:0;margin:0 0 56px;display:grid;gap:10px;color:#E2E8F0}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:rgba(200,164,93,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.3L11.5 5.8' fill='none' stroke='%23E3CB91' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.hero-right{position:relative;align-self:end}
+.hero-right img{width:100%;max-height:600px;object-fit:cover;object-position:top;-webkit-mask:linear-gradient(180deg,#000 80%,transparent);mask:linear-gradient(180deg,#000 80%,transparent)}
+.rcard{position:absolute;left:-40px;bottom:40px;width:min(340px,90%);background:#fff;border-radius:14px;padding:22px;box-shadow:0 30px 60px -20px rgba(2,8,23,.55);display:grid;gap:14px}
+.rcard .t{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cd div{background:var(--page);border-radius:8px;text-align:center;padding:10px 0 6px}
+.cd b{display:block;font-size:1.6rem;font-weight:800;color:var(--navy);line-height:1;font-variant-numeric:tabular-nums}
+.cd span{font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rcard .btn{width:100%}
+.rcard small{font-size:.78rem;color:var(--muted);text-align:center}
+.tick{animation:tk .4s ease}@keyframes tk{from{opacity:.3;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-right{max-width:420px;margin:0 auto}.rcard{left:50%;transform:translateX(-50%);bottom:20px}.checks{margin-bottom:24px}}
 
-/* countdown */
-.cd-sec{padding-block:64px;border-block:1px solid var(--line2);background:var(--bg2)}
-.cd-sec .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
-.cd-sec h2{font-size:clamp(1.6rem,3vw,2.2rem)}
-.cd{display:flex;gap:clamp(14px,3vw,36px)}
-.cd div{text-align:center}
-.cd b{display:block;font-family:var(--serif);font-size:clamp(3rem,7vw,5rem);font-weight:500;line-height:1;color:var(--white);font-variant-numeric:tabular-nums}
-.cd span{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-.cd .sep{font-family:var(--serif);font-size:3rem;color:var(--line);align-self:flex-start;line-height:1.2}
-.tick{animation:tk .5s ease}@keyframes tk{from{opacity:.2;transform:translateY(-6px)}to{opacity:1;transform:none}}
-
+.mcta{display:none}@media(max-width:900px){.mcta{display:inline-flex;width:100%;margin-bottom:36px}}
 /* medios */
-.press{padding-block:56px;text-align:center}
-.press p{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:0 0 34px}
-.marquee{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
-.track{display:flex;align-items:center;width:max-content;animation:mq 30s linear infinite}
-.track img{height:46px;margin:0 56px;opacity:.55;filter:grayscale(1) brightness(1.6);mix-blend-mode:screen;transition:opacity .3s}
-.track img.g{height:90px;filter:none;opacity:.95}
-.track img:hover{opacity:1}
+.press{background:#fff;border-bottom:1px solid var(--line);padding-block:34px}
+.press .wrap{display:flex;align-items:center;gap:36px}
+.press p{flex:none;margin:0;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.mq{flex:1;min-width:0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-t{display:flex;align-items:center;width:max-content;animation:mq 30s linear infinite}
+.mq-t img{height:34px;margin:0 40px;filter:grayscale(1) invert(1) brightness(.3);mix-blend-mode:multiply;opacity:.75}
+.mq-t img.gl{height:64px;filter:none;mix-blend-mode:normal;opacity:1}
 @keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:700px){.press .wrap{flex-direction:column;gap:16px}}
 
-/* fecha */
-.date{position:relative;padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:520px;border-block:1px solid var(--line2)}
-.date-img{background:url(img/casa.jpg) center/cover;position:relative}
-.date-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--bg))}
-.date-copy{display:grid;align-content:center;gap:22px;padding:64px clamp(24px,6vw,96px)}
-.date-copy .big{font-family:var(--serif);font-size:clamp(3rem,6vw,5.4rem);line-height:.95;color:var(--white)}
-.date-copy .big i{font-weight:500}
-.date-list{display:grid;gap:0;border-top:1px solid var(--line)}
-.date-list div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line2);font-size:.95rem}
-.date-list span{color:var(--muted)}.date-list b{color:var(--white);font-weight:600;text-align:right}
-@media(max-width:820px){.date{grid-template-columns:1fr}.date-img{min-height:280px}.date-img::after{background:linear-gradient(0deg,var(--bg),transparent 60%)}}
+/* agenda (fecha) */
+.agenda{display:grid;grid-template-columns:1.2fr 1fr;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(15,23,42,.25)}
+.agenda .img{min-height:320px;background:linear-gradient(90deg,transparent 60%,rgba(255,255,255,.0)),url(img/casa.jpg) center/cover}
+.agenda .info{padding:40px;display:grid;gap:18px;align-content:center}
+.agenda dl{margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.agenda dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.agenda dt{color:var(--muted);font-size:.9rem}.agenda dd{margin:0;font-weight:700;text-align:right}
+@media(max-width:820px){.agenda{grid-template-columns:1fr}.agenda .img{min-height:220px}.agenda .info{padding:28px}}
 
 /* por qué */
-.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
-.why-photo{position:sticky;top:110px}
-.why-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;filter:grayscale(.2)}
-.why-photo figcaption{margin-top:14px;font-family:var(--serif);font-style:italic;color:var(--muted)}
-.why-list{display:grid;margin-top:42px;border-top:1px solid var(--line)}
-.why-item{display:grid;grid-template-columns:56px 1fr;gap:6px 18px;padding:30px 0;border-bottom:1px solid var(--line2);transition:padding .4s}
-.why-item:hover{padding-left:12px}
-.why-item h3{font-size:1.7rem;font-weight:500}
-.why-item p{grid-column:2;margin:0;color:var(--muted)}
-@media(max-width:860px){.why-grid{grid-template-columns:1fr;gap:40px}.why-photo{position:static;max-width:380px}}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 24px;display:grid;gap:12px;align-content:start;transition:transform .3s,box-shadow .3s,border-color .3s}
+.why article:hover{transform:translateY(-4px);box-shadow:0 24px 50px -28px rgba(15,23,42,.35);border-color:var(--gold2)}
+.ico{width:44px;height:44px;border-radius:10px;background:var(--navy);display:grid;place-items:center}
+.ico svg{width:22px;height:22px;fill:none;stroke:var(--gold2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.why p{margin:0;color:var(--slate);font-size:.94rem}
+.why-intro{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:end;margin-bottom:44px}
+.why-intro img{width:120px;height:150px;object-fit:cover;object-position:top;border-radius:12px;background:var(--navy)}
+@media(max-width:960px){.why{grid-template-columns:1fr 1fr}}@media(max-width:560px){.why{grid-template-columns:1fr}.why-intro{grid-template-columns:1fr}}
 
 /* empieza */
-.start{position:relative;padding-block:clamp(120px,18vw,220px);text-align:center;overflow:hidden;isolation:isolate}
-.start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--bg),rgba(10,20,36,.55),var(--bg)),url(img/audiencia.jpg) center/cover;filter:grayscale(1)}
-.start h2{font-size:clamp(3.4rem,9vw,7.5rem);font-weight:800}
-.start p{color:var(--text);margin:20px auto 34px;max-width:46ch}
+.start{position:relative;overflow:hidden;isolation:isolate;text-align:center;padding-block:clamp(90px,12vw,150px)}
+.start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(11,31,58,.82),rgba(11,31,58,.9)),url(img/audiencia.jpg) center/cover}
+.start h2{font-size:clamp(2.8rem,7vw,5.4rem)}
+.start p{max-width:48ch;margin:16px auto 30px;color:#CBD5E1}
 
-/* precios */
-.plans{display:grid;grid-template-columns:1fr 1.15fr;gap:0;max-width:1000px;margin:60px auto 0;border:1px solid var(--line)}
-.plan{padding:48px 44px;display:flex;flex-direction:column;gap:22px}
-.plan+.plan{border-left:1px solid var(--line);background:linear-gradient(160deg,rgba(255,138,92,.12),transparent 60%),var(--card);position:relative}
-.plan .tag{position:absolute;top:0;right:44px;transform:translateY(-50%);background:var(--metal);color:#1a0f0a;font-size:.68rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
-.plan h3{font-size:2rem}
-.plan .price{font-family:var(--serif);font-size:4.6rem;line-height:1;color:var(--white)}
-.plan .price sup{font-size:.4em;vertical-align:1.1em;margin-right:4px;color:var(--gold)}
-.plan .price small{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-left:8px;letter-spacing:.06em}
-.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;flex:1}
-.plan li{display:grid;grid-template-columns:20px 1fr;gap:12px;color:var(--text)}
-.plan li::before{content:"✦";color:var(--gold);font-size:.8rem;padding-top:3px}
-.plan li.inc{color:var(--muted);font-style:italic}.plan li.inc::before{content:""}
-.plan .btn{width:100%}
-.secure{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px;font-size:.82rem;color:var(--muted)}
-.secure span::before{content:"◆ ";color:var(--gold)}
-@media(max-width:820px){.plans{grid-template-columns:1fr}.plan+.plan{border-left:0;border-top:1px solid var(--line);order:-1}.plan{padding:40px 28px}}
+/* tabla precios */
+.compare{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(15,23,42,.35);max-width:960px;margin:0 auto}
+.compare table{width:100%;border-collapse:collapse}
+.compare th,.compare td{padding:16px 22px;border-bottom:1px solid var(--line);text-align:center;font-size:.95rem}
+.compare th:first-child,.compare td:first-child{text-align:left;color:var(--slate)}
+.compare thead th{vertical-align:bottom;padding-top:30px}
+.compare thead .plan{display:grid;gap:4px;justify-items:center}
+.compare .pn{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.compare .pp{font-family:var(--serif);font-size:3rem;color:var(--navy);line-height:1}
+.compare .pp sup{font-size:.45em;vertical-align:1em}
+.compare .vipcol{background:linear-gradient(180deg,rgba(200,164,93,.12),rgba(200,164,93,.04))}
+.compare thead .vipcol{position:relative}
+.badge{display:inline-block;background:var(--navy);color:var(--gold2);font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:99px;margin-bottom:6px}
+.yes{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:var(--gold2);font-size:.8rem;font-weight:800}
+.no{color:#CBD5E1;font-size:1.2rem}
+.compare tfoot td{border:0;padding:22px}
+.compare tfoot .btn{width:100%}
+.secure{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:.85rem;color:var(--muted)}
+.secure span{display:flex;align-items:center;gap:6px}.secure svg{width:16px;height:16px;fill:none;stroke:var(--goldd);stroke-width:2}
+@media(max-width:640px){.compare th,.compare td{padding:12px 10px;font-size:.84rem}.compare .pp{font-size:2.2rem}.compare tfoot td{padding:12px 8px}.compare tfoot .btn{padding:0 10px;font-size:.8rem}}
 
 /* oportunidad */
-.opp{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.opp p{color:var(--text);margin:20px 0 0}
-.video{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border:0;padding:0;cursor:pointer;background:#000;width:100%}
-.video img{width:100%;height:100%;object-fit:cover;opacity:.75;transition:transform 1s,opacity .5s}
-.video:hover img{transform:scale(1.05);opacity:.9}
-.play{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:1px solid var(--gold2);display:grid;place-items:center;backdrop-filter:blur(6px);background:rgba(10,20,36,.35)}
-.play::before{content:"";border-left:20px solid var(--gold2);border-block:13px solid transparent;margin-left:6px}
-.play::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid var(--line);animation:ring 2.4s ease-out infinite}
-@keyframes ring{from{transform:scale(.85);opacity:1}to{transform:scale(1.35);opacity:0}}
-.video .cap{position:absolute;left:24px;bottom:22px;font-family:var(--serif);font-style:italic;color:var(--white);font-size:1.2rem}
-@media(max-width:860px){.opp{grid-template-columns:1fr;gap:40px}.video{aspect-ratio:16/11}}
+.opp{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.opp p{color:var(--slate);margin:16px 0 0}
+.video{position:relative;display:block;width:100%;aspect-ratio:16/10;border:0;padding:0;border-radius:16px;overflow:hidden;cursor:pointer;background:var(--navy)}
+.video img{width:100%;height:100%;object-fit:cover;opacity:.55;transition:transform .8s,opacity .4s}
+.video:hover img{transform:scale(1.04);opacity:.7}
+.play{position:absolute;left:50%;top:50%;width:80px;height:80px;margin:-40px 0 0 -40px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 12px rgba(255,255,255,.18)}
+.play::before{content:"";border-left:20px solid var(--navy);border-block:12px solid transparent;margin-left:6px}
+.video .cap{position:absolute;left:18px;bottom:16px;color:#fff;font-size:.85rem;font-weight:600;background:rgba(11,31,58,.7);padding:6px 12px;border-radius:99px}
+@media(max-width:860px){.opp{grid-template-columns:1fr;gap:36px}}
+
+/* calculadora */
+.calc{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.cbox{background:#fff;color:var(--ink);border-radius:18px;padding:32px;display:grid;gap:22px;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.field label{display:flex;justify-content:space-between;align-items:baseline;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.field output{font-size:1.3rem;font-weight:800;color:var(--navy);letter-spacing:0;text-transform:none;font-variant-numeric:tabular-nums}
+.field input{width:100%;margin-top:10px;accent-color:var(--goldd)}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.res div{background:var(--page);border-radius:12px;padding:16px}
+.res div:first-child{grid-column:1/-1;background:var(--navy);color:#fff}
+.res small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.res div:first-child small{color:var(--gold2)}
+.res b{display:block;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
+.res div:first-child b{color:#fff;font-size:clamp(2rem,4.5vw,2.8rem)}
+.bar{height:10px;border-radius:99px;overflow:hidden;display:flex;background:var(--page)}
+.bar i{height:100%;transition:width .35s}
+.disc{font-size:.75rem;color:var(--muted);margin:0}
+@media(max-width:860px){.calc{grid-template-columns:1fr;gap:36px}.cbox{padding:22px}}
 
 /* autoridad */
-.auth{background:var(--bg2);border-block:1px solid var(--line2)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px;border-top:1px solid var(--line)}
-.stats div{padding:34px 24px 0 0}
-.stats div+div{padding-left:28px;border-left:1px solid var(--line2)}
-.stats b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(3rem,7vw,5.6rem);line-height:1;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
-.stats span{display:block;margin-top:12px;color:var(--muted);font-size:.92rem}
-.auth-row{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end}
-.auth-row p{color:var(--text)}
-.auth-row img{width:100%;max-height:520px;object-fit:cover;object-position:top}
-@media(max-width:820px){.auth-row{grid-template-columns:1fr}.auth-row img{max-height:420px}.stats{grid-template-columns:1fr}.stats div,.stats div+div{padding:24px 0;border-left:0;border-bottom:1px solid var(--line2)}}
+.auth{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.auth img{width:100%;max-height:540px;object-fit:cover;object-position:top;border-radius:16px;background:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 18px}
+.stats b{display:block;font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.2rem);line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stats span{display:block;margin-top:8px;font-size:.86rem;color:var(--slate)}
+@media(max-width:860px){.auth{grid-template-columns:1fr}.auth img{max-height:380px}.stats{grid-template-columns:1fr}}
 
-/* temario */
-.mods{margin-top:56px;border-top:1px solid var(--line)}
-.mod{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line2);transition:background .4s,padding .4s}
-.mod:hover{background:linear-gradient(90deg,rgba(255,138,92,.07),transparent);padding-left:14px}
-.mod .num{font-size:1.6rem}
-.mod h3{font-size:1.6rem;font-weight:500}
-.mod p{margin:0;color:var(--muted)}
-.bonus{margin-top:36px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:36px 40px;border:1px solid var(--gold);background:linear-gradient(110deg,rgba(255,138,92,.16),transparent 70%)}
-.bonus .tag{font-size:.7rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#1a0f0a;background:var(--metal);padding:8px 14px;border-radius:999px;white-space:nowrap}
-.bonus h3{font-size:1.8rem}.bonus p{margin:6px 0 0;color:var(--text)}
-@media(max-width:820px){.mod{grid-template-columns:52px 1fr;gap:6px 16px}.mod p{grid-column:2}.bonus{grid-template-columns:1fr;padding:28px}}
+/* timeline temario */
+.tl{position:relative;max-width:880px;margin:0 auto;padding-left:44px}
+.tl::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--gold),var(--navy3))}
+.step{position:relative;padding:0 0 30px}
+.step::before{content:attr(data-n);position:absolute;left:-44px;top:0;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--gold2);font-size:.75rem;font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 5px var(--page)}
+.step .c{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;transition:border-color .3s,transform .3s}
+.step:hover .c{border-color:var(--gold);transform:translateX(4px)}
+.step p{margin:4px 0 0;color:var(--slate);font-size:.94rem}
+.bonus{max-width:880px;margin:10px auto 0;background:var(--navy);color:#CBD5E1;border-radius:16px;padding:30px 32px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border:1px solid rgba(200,164,93,.5)}
+.bonus h3{color:#fff;font-size:1.4rem;margin:6px 0}
+@media(max-width:700px){.bonus{grid-template-columns:1fr}}
 
-/* testimonios */
-.testis{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:64px}
-.testi{margin:0;display:grid;gap:22px;align-content:start}
-.testi blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:1.45rem;line-height:1.4;color:var(--white)}
-.testi blockquote::before{content:"“";display:block;font-size:4rem;line-height:.6;color:var(--gold)}
-.who{display:flex;align-items:center;gap:14px}
-.who button{position:relative;width:64px;height:64px;border-radius:50%;padding:0;border:1px solid var(--gold);overflow:hidden;cursor:pointer;background:none;flex:none}
-.who img{width:100%;height:100%;object-fit:cover}
-.who button::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.45);color:var(--gold2);font-size:.9rem;opacity:0;transition:opacity .3s}
-.who button:hover::after{opacity:1}
-.who b{display:block;color:var(--white)}.who span{font-size:.8rem;color:var(--gold)}
-@media(max-width:860px){.testis{grid-template-columns:1fr;gap:40px}}
+/* testimonios carrusel */
+.slider{position:relative;max-width:900px;margin:0 auto}
+.slides{display:grid}
+.slide{grid-area:1/1;display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:40px;opacity:0;transform:translateX(30px);transition:opacity .5s,transform .5s;pointer-events:none}
+.slide.on{opacity:1;transform:none;pointer-events:auto}
+.avatar{position:relative;width:150px;height:150px;border-radius:50%;padding:0;border:0;cursor:pointer;background:none;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--gold)}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.avatar::after{content:"";position:absolute;right:0;bottom:6px;width:40px;height:40px;border-radius:50%;background:var(--navy)}
+.avatar::before{content:"";position:absolute;z-index:2;right:13px;bottom:18px;border-left:13px solid var(--gold2);border-block:8px solid transparent}
+.slide blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.35;color:var(--ink)}
+.slide cite{display:block;margin-top:14px;font-style:normal;font-weight:700;color:var(--goldd)}
+.sctrl{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:22px}
+.sctrl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1.1rem;color:var(--navy)}
+.sctrl button:hover{border-color:var(--navy)}
+.dots{display:flex;gap:8px}.dots i{width:8px;height:8px;border-radius:99px;background:#CBD5E1;transition:width .3s,background .3s}.dots i.on{width:24px;background:var(--navy)}
+@media(max-width:700px){.slide{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px}.avatar{width:110px;height:110px}}
 
 /* faq */
-.faq{max-width:820px;margin:48px auto 0;border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line2)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-family:var(--serif);font-size:1.3rem;color:var(--white)}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 22px;font-weight:700}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--gold);font-family:var(--sans);transition:transform .3s}
+.faq summary::after{content:"+";color:var(--goldd);font-size:1.3rem;line-height:1;transition:transform .3s}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq p{margin:0 0 24px;color:var(--muted);max-width:62ch}
-.tbd{font-style:normal;font-size:.72rem;color:#fbbf24;border:1px dashed rgba(251,191,36,.5);padding:1px 8px;border-radius:99px;margin-left:6px}
+.faq p{margin:0;padding:0 22px 20px;color:var(--slate)}
+.tbd{font-style:normal;font-size:.7rem;color:#92400E;background:#FEF3C7;padding:2px 8px;border-radius:99px;margin-left:6px}
 
-/* cierre */
-.final{text-align:center;padding-block:clamp(100px,14vw,170px);background:radial-gradient(50% 70% at 50% 100%,rgba(255,138,92,.18),transparent 70%)}
-.final h2{font-size:clamp(3rem,8vw,6.5rem);font-weight:800}
-.final .cd{justify-content:center;margin:44px 0}
-footer{border-top:1px solid var(--line2);padding-block:44px;font-size:.85rem;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
-footer nav{display:flex;gap:24px;flex-wrap:wrap}footer a{text-decoration:none}footer a:hover{color:var(--gold2)}
-
-.center{text-align:center}.center .kicker{justify-content:center}.center .kicker::after{content:"";width:36px;height:1px;background:var(--gold)}
+.final{text-align:center}
+.final .cd{max-width:420px;margin:34px auto}
+.final .cd div{background:var(--navy2)}.final .cd b{color:#fff}.final .cd span{color:#94A3B8}
+footer{background:#07152A;color:#94A3B8;padding-block:40px;font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+footer .logo{color:#fff}footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}footer a{text-decoration:none}footer a:hover{color:#fff}
 .sticky{display:none}
-@media(max-width:760px){.sticky{display:flex;position:fixed;z-index:60;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 10px 18px;border-radius:999px;background:rgba(19,19,23,.92);backdrop-filter:blur(12px);border:1px solid var(--line);transform:translateY(150%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.sticky.show{transform:none}.sticky b{color:var(--white);font-size:.95rem;display:block;line-height:1.2}.sticky span{font-size:.72rem;color:var(--muted)}.sticky .btn{height:46px;padding:0 20px;font-size:.72rem}.sticky .btn::after{display:none}footer{padding-bottom:110px}}
-.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);z-index:90;background:var(--white);color:#1a0f0a;padding:12px 20px;border-radius:999px;font-size:.9rem;font-weight:600}
-
-/* entradas */
-.js [data-r]{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+@media(max-width:760px){.sticky{display:flex;position:fixed;z-index:60;left:0;right:0;bottom:0;align-items:center;justify-content:space-between;gap:12px;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:#fff;border-top:1px solid var(--line);box-shadow:0 -10px 30px -10px rgba(15,23,42,.2);transform:translateY(110%);transition:transform .4s}.sticky.show{transform:none}.sticky b{display:block;color:var(--navy);line-height:1.2}.sticky span{font-size:.74rem;color:var(--muted)}.sticky .btn{height:46px;padding:0 18px;font-size:.85rem}footer{padding-bottom:110px}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:90;background:var(--navy);color:#fff;padding:12px 20px;border-radius:10px;font-size:.9rem}
+.js [data-r]{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
 .js [data-r].in{opacity:1;transform:none}
-.hero-copy>*{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}
-.hero-copy>*:nth-child(2){animation-delay:.1s}.hero-copy>*:nth-child(3){animation-delay:.25s}.hero-copy>*:nth-child(4){animation-delay:.4s}.hero-copy>*:nth-child(5){animation-delay:.55s}.hero-copy>*:nth-child(6){animation-delay:.7s}
-@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.js [data-r]{opacity:1;transform:none}.track{animation:mq 90s linear infinite!important}}
+.hero-copy>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.hero-copy>*:nth-child(2){animation-delay:.08s}.hero-copy>*:nth-child(3){animation-delay:.16s}.hero-copy>*:nth-child(4){animation-delay:.24s}.hero-copy>*:nth-child(5){animation-delay:.32s}
+.rcard{animation:up 1s .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:900px){@keyframes up{from{opacity:0}to{opacity:1}}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.js [data-r]{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header class="nav" id="nav"><div class="wrap">
-  <a class="logo" href="#">Paola Albán</a>
-  <div class="nav-cd"><span><b data-u="d">00</b>días</span><span><b data-u="h">00</b>h</span><span><b data-u="m">00</b>min</span><span><b data-u="s">00</b>s</span></div>
-  <a class="btn ghost" href="#precios" style="height:44px;padding:0 22px;font-size:.72rem">Reservar</a>
+<div class="util"><div class="wrap"><span class="live">Inscripciones abiertas</span><span class="hide">Comienza en <b data-u="d">00</b>d <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</span><span>13 feb 2027 · 12 PM ET</span></div></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#">Paola Albán<small>REAL ESTATE MASTERCLASS</small></a>
+  <nav><a href="#por-que">Por qué Paola</a><a href="#temario">Temario</a><a href="#calculadora">Calculadora</a><a href="#precios">Precios</a></nav>
+  <a class="btn" href="#precios">Reservar</a>
 </div></header>
 
-<section class="hero" data-hero>
-  <div class="hero-img"><img src="img/paola-hero.jpg" alt="Paola Albán"></div>
-  <div class="wrap"><div class="hero-copy">
-    <div class="kicker">Masterclass en vivo · Paola Albán</div>
-    <h1 style="margin-top:22px">Invierte.<em>Transforma.</em>Gana.</h1>
-    <p class="sub">Bienes raíces en Estados Unidos, explicado en español.</p>
-    <p class="lede">Aprende a convertir oportunidades inmobiliarias en fuentes de ingreso, paso a paso, con quien lleva más de 22 años haciéndolo.</p>
-    <div class="actions"><a class="btn" href="#precios">Reservar mi lugar</a><a class="btn ghost" href="#temario">Ver el temario</a></div>
-    <div class="hero-facts"><div><small>Fecha</small><b>13 feb 2027</b></div><div><small>Hora</small><b>12:00 PM ET</b></div><div><small>Modalidad</small><b>En vivo · Zoom</b></div></div>
-  </div></div>
-</section>
-
-<section class="cd-sec"><div class="wrap">
-  <h2>La masterclass <em>comienza en</em></h2>
-  <div class="cd"><div><b data-u="d">00</b><span>Días</span></div><span class="sep">:</span><div><b data-u="h">00</b><span>Horas</span></div><span class="sep">:</span><div><b data-u="m">00</b><span>Minutos</span></div><span class="sep">:</span><div><b data-u="s">00</b><span>Segundos</span></div></div>
-</div></section>
-
-<section class="press">
-  <p>Reconocida en principales medios</p>
-  <div class="marquee"><div class="track">
-    <img src="img/logo-visionlatina.png" alt="Visión Latina"><img src="img/logo-hoydia.png" alt="Hoy Día"><img class="g" src="img/logo-despierta.png" alt="Despierta América"><img src="img/logo-megatv.png" alt="Mega TV"><img src="img/logo-telemundo.png" alt="Telemundo">
-    <img src="img/logo-visionlatina.png" alt=""><img src="img/logo-hoydia.png" alt=""><img class="g" src="img/logo-despierta.png" alt=""><img src="img/logo-megatv.png" alt=""><img src="img/logo-telemundo.png" alt="">
-  </div></div>
-</section>
-
-<section class="date">
-  <div class="date-img" aria-hidden="true"></div>
-  <div class="date-copy" data-r>
-    <div class="kicker">Fecha y hora</div>
-    <p class="big" style="margin:0">13 de febrero<br><em>2027</em></p>
-    <div class="date-list"><div><span>Hora</span><b>12:00 PM (ET)</b></div><div><span>Modalidad</span><b>100% online · En vivo por Zoom</b></div><div><span>Desde</span><b>Donde estés</b></div></div>
-    <a class="btn" href="#precios" style="justify-self:start">Reservar mi lugar</a>
+<section class="hero dark" data-hero><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <span class="eyebrow">Masterclass en vivo · 100% en español</span>
+    <h1>Invierte, transforma <span class="g">y gana</span> en bienes raíces</h1>
+    <p class="lede">Aprende a convertir oportunidades inmobiliarias en Estados Unidos en fuentes de ingreso, con la experiencia de más de 22 años de Paola Albán.</p>
+    <ul class="checks"><li>9 estrategias, desde $1,000 o con financiamiento</li><li>Opciones para invertir con SSN o ITIN</li><li>En vivo por Zoom, con casos reales</li></ul>
+    <a class="btn mcta" href="#precios">Reservar mi lugar · desde $99</a>
   </div>
-</section>
-
-<section><div class="wrap why-grid">
-  <figure class="why-photo" style="margin:0" data-r><img src="img/paola-why.jpg" alt="Paola Albán"><figcaption>Paola Albán, inversionista inmobiliaria</figcaption></figure>
-  <div>
-    <div class="kicker" data-r>Por qué aprender con ella</div>
-    <h2 style="margin-top:18px" data-r>¿Por qué aprender con <em>Paola Albán?</em></h2>
-    <div class="why-list">
-      <div class="why-item" data-r><span class="num">I.</span><h3>Entiende cómo mover tu dinero</h3><p>Aprende en vivo, paso a paso y en español, qué revisar antes de comprometer tu capital.</p></div>
-      <div class="why-item" data-r><span class="num">II.</span><h3>Explora cómo empezar</h3><p>Estrategias y opciones de financiamiento según tus recursos y objetivos.</p></div>
-      <div class="why-item" data-r><span class="num">III.</span><h3>Descubre dónde está el potencial</h3><p>Reconoce oportunidades y analiza si los números permiten generar una ganancia.</p></div>
-      <div class="why-item" data-r><span class="num">IV.</span><h3>Aprende de quien ya lo hizo</h3><p>Cómo se construye patrimonio con bienes raíces y qué errores evitar.</p></div>
+  <div class="hero-right">
+    <img src="img/paola-hero.jpg" alt="Paola Albán">
+    <div class="rcard">
+      <span class="t">La masterclass comienza en</span>
+      <div class="cd"><div><b data-u="d">00</b><span>Días</span></div><div><b data-u="h">00</b><span>Horas</span></div><div><b data-u="m">00</b><span>Min</span></div><div><b data-u="s">00</b><span>Seg</span></div></div>
+      <a class="btn" href="#precios">Reservar mi lugar</a>
+      <small>Desde $99 · 13 feb 2027 · 12 PM ET</small>
     </div>
   </div>
 </div></section>
 
-<section class="start"><div class="wrap" data-r>
-  <h2>Empieza <em>hoy mismo.</em></h2>
-  <p>Un solo día, en vivo, para entender cómo funciona el mercado inmobiliario en Estados Unidos.</p>
+<div class="press"><div class="wrap"><p>Reconocida en</p><div class="mq"><div class="mq-t">
+  <img src="img/logo-visionlatina.png" alt="Visión Latina"><img src="img/logo-hoydia.png" alt="Hoy Día"><img class="gl" src="img/logo-despierta.png" alt="Despierta América"><img src="img/logo-megatv.png" alt="Mega TV"><img src="img/logo-telemundo.png" alt="Telemundo">
+  <img src="img/logo-visionlatina.png" alt=""><img src="img/logo-hoydia.png" alt=""><img class="gl" src="img/logo-despierta.png" alt=""><img src="img/logo-megatv.png" alt=""><img src="img/logo-telemundo.png" alt="">
+</div></div></div></div>
+
+<section><div class="wrap">
+  <div class="agenda" data-r>
+    <div class="img" aria-hidden="true"></div>
+    <div class="info">
+      <span class="eyebrow">Fecha y hora</span>
+      <h2 style="font-size:clamp(2rem,4vw,2.8rem)">13 de febrero de 2027</h2>
+      <dl><div><dt>Hora</dt><dd>12:00 PM (ET)</dd></div><div><dt>Modalidad</dt><dd>100% online, en vivo por Zoom</dd></div><div><dt>Idioma</dt><dd>Español</dd></div><div><dt>Desde</dt><dd>Donde estés</dd></div></dl>
+      <a class="btn navy" href="#precios" style="justify-self:start">Reservar mi lugar</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="por-que" style="padding-top:0"><div class="wrap">
+  <div class="why-intro" data-r><img src="img/paola-why.jpg" alt="Paola Albán"><div class="head" style="margin:0"><span class="eyebrow">Propuesta de valor</span><h2 style="margin-top:10px">¿Por qué aprender con <span class="g">Paola Albán?</span></h2></div></div>
+  <div class="why">
+    <article data-r><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3>Entiende cómo mover tu dinero</h3><p>Aprende en vivo, paso a paso y en español, qué revisar antes de comprometer tu capital.</p></article>
+    <article data-r><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></div><h3>Explora cómo empezar</h3><p>Estrategias y opciones de financiamiento según tus recursos y objetivos.</p></article>
+    <article data-r><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></div><h3>Descubre dónde está el potencial</h3><p>Reconoce oportunidades y analiza si los números permiten generar una ganancia.</p></article>
+    <article data-r><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3>Aprende de quien ya lo hizo</h3><p>Cómo se construye patrimonio con bienes raíces y qué errores evitar.</p></article>
+  </div>
+</div></section>
+
+<section class="start dark"><div class="wrap" data-r>
+  <span class="eyebrow">Tu siguiente paso</span>
+  <h2 style="margin-top:12px">Empieza <span class="g">hoy mismo</span></h2>
+  <p>Una sesión en vivo para entender cómo funciona el mercado inmobiliario en Estados Unidos y cómo empezar con tus recursos.</p>
   <a class="btn" href="#precios">Ver accesos</a>
 </div></section>
 
 <section id="precios"><div class="wrap">
-  <div class="center"><div class="kicker" data-r>Elige tu acceso</div><h2 style="margin-top:18px" data-r>Tu lugar en la <em>masterclass</em></h2></div>
-  <div class="plans" data-r>
-    <div class="plan"><h3>General</h3><div class="price"><sup>$</sup>99<small>USD</small></div>
-      <ul><li>Acceso a toda la masterclass en vivo por Zoom</li><li>Contenido 100% en español</li><li>Las 9 estrategias + bonus</li></ul>
-      <a class="btn ghost" href="#" data-buy="General">Reservar general</a></div>
-    <div class="plan"><span class="tag">Más popular</span><h3>VIP</h3><div class="price"><sup>$</sup>399<small>USD</small></div>
-      <ul><li class="inc">Todo lo de la entrada general, más:</li><li>Sesión uno a uno con Paola para crear tu plan de acción</li><li>Grabación disponible por 30 días</li><li>Libro «Creando fortuna en bienes raíces»</li><li>Grupo privado y exclusivo de WhatsApp</li></ul>
-      <a class="btn" href="#" data-buy="VIP">Reservar VIP</a></div>
-  </div>
-  <div class="secure"><span>Pago 100% seguro</span><span>Acceso inmediato por correo</span><span>Política de devoluciones</span></div>
+  <div class="head center" data-r><span class="eyebrow">Accesos</span><h2 style="margin-top:10px">Elige tu <span class="g">masterclass</span></h2><p>Compara y elige. Los dos accesos incluyen la masterclass completa en vivo.</p></div>
+  <div class="compare" data-r><table>
+    <thead><tr><th></th><th><div class="plan"><span class="pn">General</span><span class="pp"><sup>$</sup>99</span></div></th><th class="vipcol"><div class="plan"><span class="badge">Más popular</span><span class="pn">VIP</span><span class="pp"><sup>$</sup>399</span></div></th></tr></thead>
+    <tbody>
+      <tr><td>Masterclass completa en vivo por Zoom</td><td><span class="yes">✓</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+      <tr><td>Contenido 100% en español</td><td><span class="yes">✓</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+      <tr><td>9 estrategias + bonus</td><td><span class="yes">✓</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+      <tr><td>Grabación por 30 días</td><td><span class="no">—</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+      <tr><td>Sesión uno a uno con Paola para tu plan de acción</td><td><span class="no">—</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+      <tr><td>Libro «Creando fortuna en bienes raíces»</td><td><span class="no">—</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+      <tr><td>Grupo privado y exclusivo de WhatsApp</td><td><span class="no">—</span></td><td class="vipcol"><span class="yes">✓</span></td></tr>
+    </tbody>
+    <tfoot><tr><td></td><td><a class="btn out" href="#" data-buy="General">Reservar</a></td><td class="vipcol"><a class="btn" href="#" data-buy="VIP">Reservar VIP</a></td></tr></tfoot>
+  </table></div>
+  <div class="secure"><span><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Pago 100% seguro</span><span><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg>Acceso inmediato por correo</span><span><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5z"/></svg>Política de devoluciones</span></div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap opp">
-  <div data-r>
-    <div class="kicker">La oportunidad</div>
-    <h2 style="margin-top:18px">No necesitas ser rico para <em>empezar a invertir.</em></h2>
-    <p>Necesitas saber dónde están las oportunidades y cómo evaluarlas. En Invierte, Transforma y Gana, Paola te enseña las estrategias y los métodos para invertir en bienes raíces en Estados Unidos, aunque hoy partas desde cero.</p>
-    <p>Trabajas duro todos los días para sostener tu presente. Ahora aprende a invertir para construir el futuro que sueñas.</p>
-  </div>
-  <button class="video" data-video data-r aria-label="Reproducir video"><img src="img/audiencia.jpg" alt=""><span class="play"></span><span class="cap">Un mensaje de Paola</span></button>
+<section style="background:#fff;border-block:1px solid var(--line)"><div class="wrap opp">
+  <div data-r><span class="eyebrow">La oportunidad</span><h2 style="margin-top:10px">No necesitas ser rico para <span class="g">empezar a invertir</span></h2>
+    <p>Necesitas saber dónde están las oportunidades y cómo evaluarlas. Paola te enseña las estrategias y los métodos para invertir en bienes raíces en Estados Unidos, aunque hoy partas desde cero.</p>
+    <p>Trabajas duro todos los días para sostener tu presente. Ahora aprende a invertir para construir el futuro que sueñas.</p></div>
+  <button class="video" data-video data-r aria-label="Reproducir video"><img src="img/audiencia.jpg" alt=""><span class="play"></span><span class="cap">Mensaje de Paola · 2:30</span></button>
 </div></section>
 
-
-<section class="calc" id="calculadora"><div class="wrap calc-grid">
-  <div data-r>
-    <div class="kicker">Pruébalo ahora</div>
-    <h2 style="margin-top:18px">La <em>Regla del 70%</em>, en tus manos</h2>
-    <p style="margin-top:20px;max-width:46ch">Es una de las 9 estrategias de la masterclass. Mueve los valores y mira cuánto deberías ofrecer como máximo por una propiedad para que los números trabajen a tu favor.</p>
-    <p style="margin-top:14px;max-width:46ch;color:var(--muted)">En vivo, Paola te enseña a estimar cada número con casos reales.</p>
-    <a class="btn" href="#precios" style="margin-top:26px">Quiero aprender a calcularlo</a>
-  </div>
-  <div class="calc-box" data-r>
-    <div class="field"><label for="arv">Valor de venta después de remodelar <output id="arvO">$250,000</output></label><input id="arv" type="range" min="80000" max="900000" step="5000" value="250000"></div>
+<section class="dark" id="calculadora"><div class="wrap calc">
+  <div data-r><span class="eyebrow">Herramienta</span><h2 style="margin-top:10px">Calcula tu oferta con la <span class="g">Regla del 70%</span></h2>
+    <p style="margin-top:16px;color:#94A3B8;max-width:46ch">Es una de las 9 estrategias de la masterclass. Ajusta los valores y mira cuánto deberías ofrecer como máximo por una propiedad.</p>
+    <a class="btn" href="#precios" style="margin-top:24px">Aprende a calcularlo en vivo</a></div>
+  <div class="cbox" data-r>
+    <div class="field"><label for="arv">Valor de venta tras remodelar <output id="arvO">$250,000</output></label><input id="arv" type="range" min="80000" max="900000" step="5000" value="250000"></div>
     <div class="field"><label for="rep">Costo de remodelación <output id="repO">$40,000</output></label><input id="rep" type="range" min="0" max="250000" step="1000" value="40000"></div>
-    <div class="result">
-      <div><small>Tu oferta máxima</small><b id="offer">$135,000</b></div>
-      <div><small>Remodelación</small><b id="repR" style="font-size:1.6rem">$40,000</b></div>
-      <div><small>Margen para gastos y ganancia</small><b id="mar" style="font-size:1.6rem">$75,000</b></div>
-    </div>
-    <div class="bar" aria-hidden="true"><i class="o" id="bo"></i><i class="r" id="br"></i><i class="m" id="bm"></i></div>
-    <div class="legend"><span style="--c:#FF8A5C">Compra</span><span style="--c:#5B7FB8">Remodelación</span><span style="--c:#FFC371">Gastos y ganancia</span></div>
+    <div class="res"><div><small>Oferta máxima recomendada</small><b id="offer">$135,000</b></div><div><small>Remodelación</small><b id="repR">$40,000</b></div><div><small>Gastos y ganancia</small><b id="mar">$75,000</b></div></div>
+    <div class="bar" aria-hidden="true"><i id="bo" style="background:var(--navy)"></i><i id="br" style="background:#94A3B8"></i><i id="bm" style="background:var(--gold)"></i></div>
     <p class="disc">Ejemplo ilustrativo. No es asesoría financiera.</p>
   </div>
 </div></section>
-<section class="auth"><div class="wrap">
-  <div class="auth-row">
-    <div data-r><div class="kicker">Tu mentora</div><h2 style="margin-top:18px">Aprende de alguien <em>que ya lo hizo.</em></h2><p style="margin-top:20px;max-width:52ch">Más de dos décadas comprando, remodelando y vendiendo propiedades en Estados Unidos. Hoy lo enseña en español, para que no tengas que aprenderlo cometiendo errores.</p><a class="btn" href="#precios" style="margin-top:28px">Reservar mi lugar</a></div>
-    <img src="img/paola-proof.jpg" alt="Paola Albán" data-r>
-  </div>
-  <div class="stats">
-    <div data-r><b data-count>+80,000</b><span>operaciones de compra, venta e inversión</span></div>
-    <div data-r><b data-count>+22</b><span>años en el mercado inmobiliario</span></div>
-    <div data-r><b data-count>+158M</b><span>USD en volumen acumulado</span></div>
-  </div>
+
+<section><div class="wrap auth">
+  <img src="img/paola-proof.jpg" alt="Paola Albán" data-r>
+  <div data-r><span class="eyebrow">Tu mentora</span><h2 style="margin-top:10px">Aprende de alguien <span class="g">que ya lo hizo</span></h2>
+    <p style="color:var(--slate);margin-top:16px;max-width:54ch">Más de dos décadas comprando, remodelando y vendiendo propiedades en Estados Unidos. Hoy lo enseña en español, para que no tengas que aprenderlo cometiendo errores.</p>
+    <div class="stats"><div><b data-count>+80,000</b><span>operaciones de compra, venta e inversión</span></div><div><b data-count>+22</b><span>años en el mercado inmobiliario</span></div><div><b data-count>+158M</b><span>USD en volumen acumulado</span></div></div>
+    <a class="btn navy" href="#precios" style="margin-top:26px">Reservar mi lugar</a></div>
 </div></section>
 
-<section id="temario"><div class="wrap">
-  <div class="kicker" data-r>Temario · 9 estrategias</div>
-  <h2 style="margin-top:18px" data-r>En la masterclass <em>aprenderás</em></h2>
-  <div class="mods">
-    <div class="mod" data-r><span class="num">01</span><h3>Tax Lien &amp; Tax Deed</h3><p>Empieza con $1,000 a $2,000 comprando deuda de impuestos atrasados a cambio de intereses.</p></div>
-    <div class="mod" data-r><span class="num">02</span><h3>Rehab Loan</h3><p>Préstamos que financian hasta el 100% de la compra y la remodelación.</p></div>
-    <div class="mod" data-r><span class="num">03</span><h3>Shadow Inventory &amp; Remates</h3><p>Propiedades fuera del mercado tradicional, por debajo de su valor real.</p></div>
-    <div class="mod" data-r><span class="num">04</span><h3>Sección 8</h3><p>Compra y renta con el apoyo del gobierno en el pago del alquiler.</p></div>
-    <div class="mod" data-r><span class="num">05</span><h3>Fix &amp; Flip + BRRRR</h3><p>Compra en subasta, remodela y vende buscando una ganancia.</p></div>
-    <div class="mod" data-r><span class="num">06</span><h3>Financiamiento con SSN o ITIN</h3><p>Qué necesitas para calificar con Seguro Social, ITIN, Tax ID o W7.</p></div>
-    <div class="mod" data-r><span class="num">07</span><h3>Regla del 70%</h3><p>Calcula una oferta que deje espacio para reparaciones, gastos y ganancia.</p></div>
-    <div class="mod" data-r><span class="num">08</span><h3>Desarrollo de terrenos</h3><p>Divide un terreno en lotes o construye propiedades para vender.</p></div>
-    <div class="mod" data-r><span class="num">09</span><h3>Crowdfunding inmobiliario</h3><p>Invierte junto con otras personas en proyectos y comparte las ganancias.</p></div>
+<section id="temario" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap">
+  <div class="head center" data-r><span class="eyebrow">Temario</span><h2 style="margin-top:10px">En la masterclass <span class="g">aprenderás</span></h2><p>Nueve estrategias, de la más accesible a la más ambiciosa.</p></div>
+  <div class="tl">
+    <div class="step" data-n="01" data-r><div class="c"><h3>Tax Lien &amp; Tax Deed</h3><p>Empieza con $1,000 a $2,000 comprando deuda de impuestos atrasados a cambio de intereses.</p></div></div>
+    <div class="step" data-n="02" data-r><div class="c"><h3>Rehab Loan</h3><p>Préstamos que financian hasta el 100% de la compra y la remodelación.</p></div></div>
+    <div class="step" data-n="03" data-r><div class="c"><h3>Shadow Inventory &amp; Remates</h3><p>Propiedades fuera del mercado tradicional, por debajo de su valor real.</p></div></div>
+    <div class="step" data-n="04" data-r><div class="c"><h3>Sección 8</h3><p>Compra y renta con el apoyo del gobierno en el pago del alquiler.</p></div></div>
+    <div class="step" data-n="05" data-r><div class="c"><h3>Fix &amp; Flip + Método BRRRR</h3><p>Compra en subasta, remodela y vende buscando una ganancia.</p></div></div>
+    <div class="step" data-n="06" data-r><div class="c"><h3>Financiamiento con SSN o ITIN</h3><p>Qué necesitas para calificar con Seguro Social, ITIN, Tax ID o W7.</p></div></div>
+    <div class="step" data-n="07" data-r><div class="c"><h3>Regla del 70%</h3><p>Calcula una oferta que deje espacio para reparaciones, gastos y ganancia.</p></div></div>
+    <div class="step" data-n="08" data-r><div class="c"><h3>Desarrollo de terrenos</h3><p>Divide un terreno en lotes o construye propiedades para vender.</p></div></div>
+    <div class="step" data-n="09" data-r><div class="c"><h3>Crowdfunding inmobiliario</h3><p>Invierte junto con otras personas en proyectos y comparte las ganancias.</p></div></div>
   </div>
-  <div class="bonus" data-r><span class="tag">Bonus exclusivo</span><div><h3>Bancos, protección de patrimonio y LLC</h3><p>Acceso a bancos con programas exclusivos, cómo proteger tu patrimonio y cómo estructurar tu LLC.</p></div><a class="btn" href="#precios">Quiero aprenderlo</a></div>
-</div></section>
-
-<section class="auth"><div class="wrap">
-  <div class="center"><div class="kicker" data-r>Testimonios</div><h2 style="margin-top:18px" data-r>Lo que dicen <em>sus estudiantes</em></h2></div>
-  <div class="testis">
-    <figure class="testi" data-r><blockquote>Transformé mis ahorros en propiedades de remate y multipliqué mi dinero con la asesora correcta.</blockquote><div class="who"><button data-video aria-label="Ver testimonio de Gloria"><img src="img/testimonio-1.jpg" alt=""></button><div><b>Gloria</b><span>Ver testimonio</span></div></div></figure>
-    <figure class="testi" data-r><blockquote>Lo único que puedo decirles es que confíen, que la contacten, porque me ha dado muchísimos consejos y muy buenos.</blockquote><div class="who"><button data-video aria-label="Ver testimonio de Javier"><img src="img/testimonio-2.jpg" alt=""></button><div><b>Javier</b><span>Ver testimonio</span></div></div></figure>
-    <figure class="testi" data-r><blockquote>Tu masterclass me abrió los ojos a nuevos caminos para empezar a invertir con poco dinero.</blockquote><div class="who"><button data-video aria-label="Ver testimonio de John"><img src="img/testimonio-3.jpg" alt=""></button><div><b>John</b><span>Ver testimonio</span></div></div></figure>
-  </div>
+  <div class="bonus" data-r><div><span class="eyebrow">Bonus exclusivo</span><h3>Bancos, protección de patrimonio y LLC</h3><p style="margin:0">Acceso a bancos con programas exclusivos, protección de patrimonio y estructuración de LLC.</p></div><a class="btn" href="#precios">Lo quiero</a></div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="center"><div class="kicker" data-r>Dudas</div><h2 style="margin-top:18px" data-r>Preguntas <em>frecuentes</em></h2></div>
+  <div class="head center" data-r><span class="eyebrow">Testimonios</span><h2 style="margin-top:10px">Lo que dicen <span class="g">sus estudiantes</span></h2></div>
+  <div class="slider" data-r>
+    <div class="slides">
+      <div class="slide on"><button class="avatar" data-video aria-label="Ver testimonio de Gloria"><img src="img/testimonio-1.jpg" alt=""></button><div><blockquote>“Transformé mis ahorros en propiedades de remate y multipliqué mi dinero con la asesora correcta.”</blockquote><cite>Gloria · Estudiante</cite></div></div>
+      <div class="slide"><button class="avatar" data-video aria-label="Ver testimonio de Javier"><img src="img/testimonio-2.jpg" alt=""></button><div><blockquote>“Lo único que puedo decirles es que confíen, que la contacten, porque me ha dado muchísimos consejos y muy buenos.”</blockquote><cite>Javier · Estudiante</cite></div></div>
+      <div class="slide"><button class="avatar" data-video aria-label="Ver testimonio de John"><img src="img/testimonio-3.jpg" alt=""></button><div><blockquote>“Tu masterclass me abrió los ojos a nuevos caminos para empezar a invertir con poco dinero.”</blockquote><cite>John · Estudiante</cite></div></div>
+    </div>
+    <div class="sctrl"><button id="prev" aria-label="Anterior">←</button><div class="dots"><i class="on"></i><i></i><i></i></div><button id="next" aria-label="Siguiente">→</button></div>
+  </div>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <div class="head center" data-r><span class="eyebrow">Dudas</span><h2 style="margin-top:10px">Preguntas <span class="g">frecuentes</span></h2></div>
   <div class="faq">
-    <details open><summary>¿Necesito experiencia o mucho capital?</summary><p>No. Está pensada para quien empieza desde cero. Hay estrategias desde $1,000 y otras que se financian casi por completo.</p></details>
+    <details open><summary>¿Necesito experiencia o mucho capital?</summary><p>No. Hay estrategias desde $1,000 y otras que se financian casi por completo.</p></details>
     <details><summary>¿Puedo invertir sin Seguro Social?</summary><p>Sí. Un módulo completo cubre el financiamiento con ITIN, Tax ID y W7.</p></details>
     <details><summary>¿Cuánto dura?</summary><p>Aproximadamente 3 horas en vivo. <em class="tbd">Por confirmar</em></p></details>
-    <details><summary>¿Cómo recibo el acceso?</summary><p>Al comprar recibes por correo el enlace de Zoom y un recordatorio antes de empezar.</p></details>
+    <details><summary>¿Cómo recibo el acceso?</summary><p>Al comprar recibes por correo el enlace de Zoom y un recordatorio.</p></details>
     <details><summary>¿Y si no puedo conectarme en vivo?</summary><p>La entrada VIP incluye la grabación por 30 días.</p></details>
     <details><summary>¿Hay reembolsos?</summary><p>Según nuestra política de devoluciones. <em class="tbd">Por confirmar</em></p></details>
   </div>
 </div></section>
 
-<section class="final" data-end><div class="wrap" data-r>
-  <div class="kicker" style="justify-content:center">13 de febrero · 12 PM · Zoom</div>
-  <h2 style="margin-top:20px">Tu futuro empieza <em>con una decisión.</em></h2>
-  <div class="cd"><div><b data-u="d">00</b><span>Días</span></div><span class="sep">:</span><div><b data-u="h">00</b><span>Horas</span></div><span class="sep">:</span><div><b data-u="m">00</b><span>Min</span></div><span class="sep">:</span><div><b data-u="s">00</b><span>Seg</span></div></div>
+<section class="dark final" data-end><div class="wrap" data-r>
+  <span class="eyebrow">13 de febrero · 12 PM ET · Zoom</span>
+  <h2 style="margin-top:12px">Tu patrimonio empieza <span class="g">con una decisión</span></h2>
+  <div class="cd"><div><b data-u="d">00</b><span>Días</span></div><div><b data-u="h">00</b><span>Horas</span></div><div><b data-u="m">00</b><span>Min</span></div><div><b data-u="s">00</b><span>Seg</span></div></div>
   <a class="btn" href="#precios">Reservar mi lugar</a>
 </div></section>
 
 <footer><div class="wrap"><span class="logo">Paola Albán</span><nav><a href="#">Términos</a><a href="#">Privacidad</a><a href="#">Devoluciones</a><a href="#">Cookies</a></nav><span>© 2026 paolaalban.com</span></div></footer>
-
 <div class="sticky"><div><b>Desde $99</b><span>13 feb · 12 PM · Zoom</span></div><a class="btn" href="#precios">Reservar</a></div>
 
 <script src="common.js"></script>
 <script>
-(function(){var n=document.getElementById("nav");function f(){n.classList.toggle("solid",scrollY>40)}addEventListener("scroll",f,{passive:true});f()})();
-</script>
-<script>
-(function(){var a=document.getElementById("arv"),r=document.getElementById("rep");if(!a)return;
-var f=function(n){return "$"+Math.round(n).toLocaleString("en-US")};
+(function(){var a=document.getElementById("arv"),r=document.getElementById("rep"),f=function(n){return "$"+Math.round(n).toLocaleString("en-US")};
 function u(){var v=+a.value,c=+r.value,o=Math.max(0,v*.7-c),m=v-o-c;
-document.getElementById("arvO").textContent=f(v);document.getElementById("repO").textContent=f(c);
-document.getElementById("offer").textContent=o>0?f(o):"No conviene";document.getElementById("repR").textContent=f(c);document.getElementById("mar").textContent=f(m);
-document.getElementById("bo").style.width=(o/v*100)+"%";document.getElementById("br").style.width=(Math.min(c,v)/v*100)+"%";document.getElementById("bm").style.width=(Math.max(0,m)/v*100)+"%"}
-a.addEventListener("input",u);r.addEventListener("input",u);u()})();
+arvO.textContent=f(v);repO.textContent=f(c);offer.textContent=o>0?f(o):"No conviene";repR.textContent=f(c);mar.textContent=f(m);
+bo.style.width=(o/v*100)+"%";br.style.width=(Math.min(c,v)/v*100)+"%";bm.style.width=(Math.max(0,m)/v*100)+"%"}
+a.addEventListener("input",u);r.addEventListener("input",u);u();
+var sl=[].slice.call(document.querySelectorAll(".slide")),dt=[].slice.call(document.querySelectorAll(".dots i")),k=0,t;
+function go(n){k=(n+sl.length)%sl.length;sl.forEach(function(s,i){s.classList.toggle("on",i===k)});dt.forEach(function(d,i){d.classList.toggle("on",i===k)})}
+function auto(){clearInterval(t);t=setInterval(function(){go(k+1)},6000)}
+prev.onclick=function(){go(k-1);auto()};next.onclick=function(){go(k+1);auto()};auto()})();
 </script>
 </body>
 </html>
