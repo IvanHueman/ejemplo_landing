@@ -206,6 +206,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}footer a{text-decoration:non
 @keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.js [data-r]{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="craft.css">
+<style>:root{--cur:#0F4C3A;--cur-t:#fff;--cur-bg:rgba(15,76,58,.08);--grain:.05}.sec-title h2 .b,section h2 .b{color:inherit}</style>
 </head>
 <body>
 
@@ -359,5 +361,7 @@ box.addEventListener("click",function(e){var b=e.target.closest(".opt");if(!b)re
 var r=S[pick()];qName.textContent=r[0];qWhy.textContent=r[1];if(ans.doc!=="ssn"){qNote.hidden=false;qNote.textContent="Sin Seguro Social también se puede: el módulo de financiamiento con ITIN, Tax ID o W7 te explica qué necesitas."}else qNote.hidden=true;show(3)});
 qReset.addEventListener("click",function(){ans={};show(0)})})();
 </script>
+<script>window.CRAFT={img:".why-ph img,.auth-ph img",par:".vid img,.h-photo img"}</script>
+<script src="craft.js"></script>
 </body>
 </html>

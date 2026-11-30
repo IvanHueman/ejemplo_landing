@@ -193,6 +193,8 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margi
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.js [data-r]{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="craft.css">
+<style>:root{--cur:#6B1E2E;--cur-t:#fff;--cur-bg:rgba(107,30,46,.08);--grain:.07}section:not(.hero) h2 em{color:inherit}.final h2 em{color:var(--rose2)}</style>
 </head>
 <body>
 
@@ -360,5 +362,7 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margi
   t=setInterval(function(){go(k+1)},6500);
 })();
 </script>
+<script>window.CRAFT={img:".frame",par:".h-r img"}</script>
+<script src="craft.js"></script>
 </body>
 </html>

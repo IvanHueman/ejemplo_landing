@@ -227,6 +227,8 @@ footer .logo{color:#fff}footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}foot
 @media(max-width:900px){@keyframes up{from{opacity:0}to{opacity:1}}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.js [data-r]{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="craft.css">
+<style>:root{--cur:#C8A45D;--cur-t:#0B1F3A;--cur-bg:rgba(200,164,93,.12);--grain:.05}section:not(.hero) h2 .g{color:inherit}.dark:not(.hero) h2 .g{color:inherit}</style>
 </head>
 <body>
 
@@ -398,5 +400,7 @@ function go(n){k=(n+sl.length)%sl.length;sl.forEach(function(s,i){s.classList.to
 function auto(){clearInterval(t);t=setInterval(function(){go(k+1)},6000)}
 prev.onclick=function(){go(k-1);auto()};next.onclick=function(){go(k+1);auto()};auto()})();
 </script>
+<script>window.CRAFT={img:".agenda .img,.why-intro img,.auth img,.video img",par:".video img"}</script>
+<script src="craft.js"></script>
 </body>
 </html>
