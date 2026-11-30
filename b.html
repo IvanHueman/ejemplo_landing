@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Propuesta B · Arena | Invierte, Transforma y Gana</title>
+<title>Propuesta B · Cashflow | Invierte, Transforma y Gana</title>
 <meta name="description" content="Masterclass en vivo de Paola Albán: invierte en bienes raíces en Estados Unidos. 13 de febrero de 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* Arena: evento en vivo de alta energía. Tipografía enorme, dorado PDF, boletos y franjas. */
+/* Cashflow: verde bosque y lima eléctrico. Energía de evento en vivo, boletos, quiz interactivo. */
 :root{
-  --bg:#050505; --bg2:#0D0D0D; --card:#121212; --line:rgba(255,200,40,.35); --line2:rgba(255,255,255,.09);
-  --y:#FFC629; --y2:#FFE680; --y3:#F5A800; --white:#fff; --text:#E8E8E8; --muted:#9A9A9A;
-  --gold:linear-gradient(180deg,#FFF4B8 0%,#FFD84A 40%,#F7B500 72%,#E39B00 100%);
+  --bg:#041510; --bg2:#072019; --card:#0B2A21; --line:rgba(196,255,77,.35); --line2:rgba(255,255,255,.09);
+  --y:#C4FF4D; --y2:#E6FFA6; --y3:#8BD400; --white:#fff; --text:#E8E8E8; --muted:#9A9A9A;
+  --gold:linear-gradient(180deg,#F4FFD0 0%,#D4FF6A 40%,#B4F03A 72%,#86D61E 100%);
   --fd:"Anton",Impact,"Arial Narrow",sans-serif; --s:"Archivo",system-ui,sans-serif; --m:"JetBrains Mono",ui-monospace,monospace;
   color-scheme:dark;
 }
@@ -29,7 +29,7 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .btn:hover{transform:translateY(-3px) scale(1.02);filter:brightness(1.1)}
 .btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:sw 3s ease-in-out infinite}
 @keyframes sw{0%{left:-60%}50%,100%{left:130%}}
-.btn.dark{background:#000;color:var(--y);box-shadow:inset 0 0 0 2px var(--y)}
+.btn.dark{background:#03100C;color:var(--y);box-shadow:inset 0 0 0 2px var(--y)}
 .btn.dark::after{display:none}
 :focus-visible{outline:3px solid var(--y2);outline-offset:3px}
 
@@ -41,8 +41,28 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .ticker.tilt{transform:rotate(-2deg) scale(1.03);margin-block:-14px}
 @keyframes tk{to{transform:translateX(-50%)}}
 
+
+/* quiz */
+.quiz{background:var(--bg2);border-block:1px solid var(--line)}
+.quiz-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.qbox{background:var(--card);border:2px solid var(--y);padding:30px;position:relative;min-height:420px;display:grid;align-content:start;gap:20px}
+.qprog{display:flex;gap:6px}.qprog i{flex:1;height:5px;background:rgba(255,255,255,.1);transition:background .3s}.qprog i.on{background:var(--y)}
+.qstep{display:none;gap:14px;animation:qin .45s cubic-bezier(.2,.7,.2,1)}.qstep.on{display:grid}
+@keyframes qin{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.qstep h3{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.qstep small{font-family:var(--m);font-size:.72rem;color:var(--y);letter-spacing:.12em}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:16px 18px;background:rgba(255,255,255,.03);border:1px solid var(--line2);color:var(--white);font:600 1rem var(--s);cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.opt:hover{border-color:var(--y);background:rgba(196,255,77,.08);transform:translateX(4px)}
+.opt b{font-family:var(--m);font-size:.8rem;color:#03100C;background:var(--y);width:28px;height:28px;display:grid;place-items:center;flex:none}
+.qres h3{font-size:clamp(2.2rem,4.5vw,3.4rem);background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qres p{margin:0;color:var(--text)}
+.qres .note{font-size:.88rem;color:var(--muted);border-left:3px solid var(--y);padding-left:12px}
+.qres .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.qback{background:none;border:0;color:var(--muted);font:600 .85rem var(--s);cursor:pointer;text-decoration:underline;justify-self:start;padding:0}
+@media(max-width:860px){.quiz-wrap{grid-template-columns:1fr;gap:36px}.qbox{padding:22px;min-height:0}}
+
 /* top */
-.top{position:sticky;top:0;z-index:50;background:rgba(5,5,5,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
+.top{position:sticky;top:0;z-index:50;background:rgba(4,21,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
 .brand{font-family:var(--fd);font-size:1.4rem;letter-spacing:.06em;text-transform:uppercase;color:var(--white);text-decoration:none}
 .brand b{color:var(--y);font-weight:400}
@@ -53,9 +73,9 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 @media(max-width:640px){.live{display:none}}
 
 /* hero */
-.hero{padding:0;min-height:min(880px,calc(100svh - 64px));display:grid;overflow:hidden;isolation:isolate;background:#000}
+.hero{padding:0;min-height:min(880px,calc(100svh - 64px));display:grid;overflow:hidden;isolation:isolate;background:#03100C}
 .hero-bg{position:absolute;inset:0;z-index:-2;background:url(img/audiencia.jpg) center/cover;filter:grayscale(1) brightness(.35)}
-.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 70% 40%,rgba(255,198,41,.28),transparent 70%),linear-gradient(0deg,#000 5%,transparent 50%)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 70% 40%,rgba(196,255,77,.28),transparent 70%),linear-gradient(0deg,#000 5%,transparent 50%)}
 .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:20px;width:100%}
 .hero-copy{padding-block:64px 72px;position:relative;z-index:2}
 .hero h1{font-size:clamp(5rem,15vw,13rem);line-height:.82}
@@ -77,24 +97,24 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .cdown{background:var(--bg2);padding-block:56px;text-align:center}
 .cdown .tag{margin-bottom:22px}
 .clock{display:flex;justify-content:center;gap:clamp(8px,2vw,18px)}
-.clock div{min-width:0;width:clamp(76px,20vw,150px);background:#000;border:2px solid var(--y);padding:16px 0 10px;position:relative}
+.clock div{min-width:0;width:clamp(76px,20vw,150px);background:#03100C;border:2px solid var(--y);padding:16px 0 10px;position:relative}
 .clock div::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--bg)}
 .clock b{display:block;font-family:var(--fd);font-weight:400;font-size:clamp(3rem,9vw,6.4rem);line-height:1;font-variant-numeric:tabular-nums;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
 .clock span{font-family:var(--m);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .tick{animation:tc .35s ease}@keyframes tc{from{transform:rotateX(80deg)}to{transform:none}}
 
 /* medios */
-.press{background:radial-gradient(50% 90% at 50% 50%,#1a1505,#000);border-block:1px solid var(--line);padding-block:60px;text-align:center;overflow:hidden}
+.press{background:radial-gradient(50% 90% at 50% 50%,#0b3324,#000);border-block:1px solid var(--line);padding-block:60px;text-align:center;overflow:hidden}
 .press h2{font-size:clamp(2rem,4.6vw,3.4rem);margin-bottom:40px}
 .mq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
 .mq-t{display:flex;align-items:center;width:max-content;animation:tk 24s linear infinite}
 .mq-t img{height:70px;margin:0 54px;filter:grayscale(1) brightness(1.5);mix-blend-mode:screen;opacity:.9;transition:filter .3s}
-.mq-t img.g{height:150px;filter:drop-shadow(0 0 30px rgba(255,198,41,.4))}
+.mq-t img.g{height:150px;filter:drop-shadow(0 0 30px rgba(196,255,77,.4))}
 .mq-t img:hover{filter:none}
 @media(max-width:700px){.mq-t img{height:42px;margin:0 28px}.mq-t img.g{height:96px}}
 
 /* fecha */
-.event{padding:0;display:grid;grid-template-columns:1fr 1.1fr 1fr;min-height:460px;background:#000}
+.event{padding:0;display:grid;grid-template-columns:1fr 1.1fr 1fr;min-height:460px;background:#03100C}
 .event .img{background-size:cover;background-position:center}
 .event .img.a{background-image:linear-gradient(90deg,transparent 50%,#000),url(img/casa.jpg)}
 .event .img.b{background-image:linear-gradient(270deg,transparent 50%,#000),url(img/ciudad.jpg)}
@@ -110,7 +130,7 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line)}
 .card{background:var(--bg);padding:34px 26px 38px;display:grid;gap:14px;align-content:start;position:relative;overflow:hidden;transition:background .3s}
 .card::before{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--gold);transition:width .5s}
-.card:hover{background:#0d0b05}.card:hover::before{width:100%}
+.card:hover{background:#0a261d}.card:hover::before{width:100%}
 .card .n{font-family:var(--fd);font-size:3.6rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--y)}
 .card h3{font-size:1.8rem}
 .card p{margin:0;color:var(--muted);font-size:.95rem}
@@ -119,13 +139,13 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 
 /* empieza */
 .start{text-align:center;padding-block:clamp(110px,15vw,190px);overflow:hidden;isolation:isolate}
-.start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#050505,rgba(0,0,0,.5),#050505),url(img/audiencia.jpg) center/cover;filter:grayscale(1)}
+.start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#041510,rgba(0,0,0,.5),#041510),url(img/audiencia.jpg) center/cover;filter:grayscale(1)}
 .start h2{font-size:clamp(4rem,12vw,10rem)}
 
 /* precios: boletos */
 .tickets{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:1040px;margin:56px auto 0;align-items:center}
-.ticket{position:relative;display:grid;grid-template-columns:1fr 120px;background:#fff;color:#111;border-radius:14px;overflow:hidden;--notch:#050505}
-.ticket.vip{background:#0b0b0b;color:var(--text);box-shadow:0 0 0 3px var(--y),0 0 70px -10px rgba(255,198,41,.55);transform:scale(1.04)}
+.ticket{position:relative;display:grid;grid-template-columns:1fr 120px;background:#fff;color:#111;border-radius:14px;overflow:hidden;--notch:#041510}
+.ticket.vip{background:#03100C;color:var(--text);box-shadow:0 0 0 3px var(--y),0 0 70px -10px rgba(196,255,77,.55);transform:scale(1.04)}
 .ticket::before,.ticket::after{content:"";position:absolute;right:108px;width:24px;height:24px;border-radius:50%;background:var(--notch)}
 .ticket::before{top:-12px}.ticket::after{bottom:-12px}
 .t-main{padding:32px 30px;display:grid;gap:16px;align-content:start}
@@ -135,8 +155,8 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .t-main li{display:grid;grid-template-columns:18px 1fr;gap:8px}
 .t-main li::before{content:"";width:14px;height:14px;margin-top:4px;background:var(--y);clip-path:polygon(14% 44%,0 65%,50% 100%,100% 16%,80% 0,43% 62%)}
 .t-main li.inc{display:block;color:var(--muted);font-size:.84rem}.t-main li.inc::before{display:none}
-.t-stub{border-left:2px dashed rgba(0,0,0,.2);display:grid;place-items:center;align-content:center;gap:6px;padding:20px 8px;text-align:center;background:linear-gradient(180deg,#FFF4B8,#F7B500)}
-.vip .t-stub{border-left-color:rgba(255,198,41,.4)}
+.t-stub{border-left:2px dashed rgba(0,0,0,.2);display:grid;place-items:center;align-content:center;gap:6px;padding:20px 8px;text-align:center;background:linear-gradient(180deg,#F4FFD0,#B4F03A)}
+.vip .t-stub{border-left-color:rgba(196,255,77,.4)}
 .t-stub .p{font-family:var(--fd);font-size:3.4rem;line-height:1;color:#000}
 .t-stub .p sup{font-size:.4em;vertical-align:1em}
 .t-stub small{font-family:var(--m);font-size:.62rem;color:#000;letter-spacing:.1em}
@@ -151,20 +171,20 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 /* oportunidad */
 .opp{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .opp p{margin:18px 0 0;color:var(--text);font-size:1.05rem}
-.vid{position:relative;aspect-ratio:16/10;border:0;padding:0;cursor:pointer;overflow:hidden;background:#000;width:100%;box-shadow:12px 12px 0 var(--y)}
+.vid{position:relative;aspect-ratio:16/10;border:0;padding:0;cursor:pointer;overflow:hidden;background:#03100C;width:100%;box-shadow:12px 12px 0 var(--y)}
 .vid img{width:100%;height:100%;object-fit:cover;opacity:.6;filter:grayscale(1);transition:filter .5s,opacity .5s,transform .8s}
 .vid:hover img{filter:none;opacity:.8;transform:scale(1.04)}
 .vid .pl{position:absolute;left:50%;top:50%;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;background:var(--gold);display:grid;place-items:center;animation:pp 2s infinite}
 .vid .pl::before{content:"";border-left:28px solid #000;border-block:17px solid transparent;margin-left:8px}
-@keyframes pp{0%{box-shadow:0 0 0 0 rgba(255,198,41,.6)}100%{box-shadow:0 0 0 30px rgba(255,198,41,0)}}
+@keyframes pp{0%{box-shadow:0 0 0 0 rgba(196,255,77,.6)}100%{box-shadow:0 0 0 30px rgba(196,255,77,0)}}
 @media(max-width:860px){.opp{grid-template-columns:1fr}}
 
 /* autoridad */
-.rays{background:radial-gradient(50% 60% at 50% 0%,rgba(255,198,41,.3),transparent 70%),repeating-conic-gradient(from 0deg at 50% -20%,rgba(255,198,41,.06) 0deg 3deg,transparent 3deg 12deg),#000;overflow:hidden}
+.rays{background:radial-gradient(50% 60% at 50% 0%,rgba(196,255,77,.3),transparent 70%),repeating-conic-gradient(from 0deg at 50% -20%,rgba(196,255,77,.06) 0deg 3deg,transparent 3deg 12deg),#000;overflow:hidden}
 .auth{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .auth img{max-height:640px;width:auto;margin:0 auto;-webkit-mask:linear-gradient(180deg,#000 80%,transparent);mask:linear-gradient(180deg,#000 80%,transparent)}
 .badges{display:grid;gap:12px;margin:30px 0}
-.badge{display:flex;align-items:center;gap:18px;padding:14px 22px;background:#000;border:2px solid var(--y);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.badge{display:flex;align-items:center;gap:18px;padding:14px 22px;background:#03100C;border:2px solid var(--y);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
 .badge b{font-family:var(--fd);font-weight:400;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent;min-width:5ch}
 .badge span{font-family:var(--fd);font-size:1.25rem;text-transform:uppercase;color:var(--white);line-height:1.05}
 @media(max-width:860px){.auth{grid-template-columns:1fr}.auth img{max-height:420px}}
@@ -179,7 +199,7 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .bonus{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:34px;background:var(--gold);color:#000;clip-path:polygon(0 0,100% 0,100% 100%,20px 100%,0 calc(100% - 20px))}
 .bonus h3{color:#000;font-size:2.4rem}
 .bonus p{margin:6px 0 0;font-weight:600}
-.bonus .btn{background:#000;color:var(--y)}
+.bonus .btn{background:#03100C;color:var(--y)}
 .bonus .k{font-family:var(--m);font-size:.75rem;font-weight:700;letter-spacing:.14em}
 @media(max-width:820px){.mods{grid-template-columns:1fr}.bonus{grid-template-columns:1fr}.mod{grid-template-columns:52px 1fr}.mod .n{font-size:2.2rem}}
 
@@ -206,14 +226,14 @@ section{padding-block:clamp(80px,10vw,130px);position:relative}
 .faq p{margin:0;padding:0 22px 20px;color:var(--muted)}
 .tbd{font-style:normal;font-family:var(--m);font-size:.7rem;color:#fbbf24;border:1px dashed rgba(251,191,36,.5);padding:1px 8px;margin-left:6px}
 
-.final{text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(255,198,41,.22),transparent 70%)}
+.final{text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(196,255,77,.22),transparent 70%)}
 .final h2{font-size:clamp(3.4rem,10vw,8rem)}
 .final .clock{margin:40px 0}
 footer{border-top:1px solid var(--line2);padding-block:40px;text-align:center;font-size:.85rem;color:var(--muted)}
 footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margin:14px 0}footer a{text-decoration:none}footer a:hover{color:var(--y)}
 .center{text-align:center}
 .sticky{display:none}
-@media(max-width:760px){.sticky{display:flex;position:fixed;z-index:60;left:0;right:0;bottom:0;align-items:center;justify-content:space-between;gap:12px;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));background:#000;border-top:2px solid var(--y);transform:translateY(110%);transition:transform .4s}.sticky.show{transform:none}.sticky b{font-family:var(--fd);font-size:1.3rem;color:var(--white);font-weight:400;display:block;line-height:1}.sticky span{font-family:var(--m);font-size:.66rem;color:var(--muted)}.sticky .btn{height:48px;padding:0 20px;font-size:1rem}footer{padding-bottom:100px}}
+@media(max-width:760px){.sticky{display:flex;position:fixed;z-index:60;left:0;right:0;bottom:0;align-items:center;justify-content:space-between;gap:12px;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));background:#03100C;border-top:2px solid var(--y);transform:translateY(110%);transition:transform .4s}.sticky.show{transform:none}.sticky b{font-family:var(--fd);font-size:1.3rem;color:var(--white);font-weight:400;display:block;line-height:1}.sticky span{font-family:var(--m);font-size:.66rem;color:var(--muted)}.sticky .btn{height:48px;padding:0 20px;font-size:1rem}footer{padding-bottom:100px}}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:90;background:var(--y);color:#000;padding:12px 20px;font-weight:800;font-size:.9rem}
 
 .js [data-r]{opacity:0;transform:translateY(40px) scale(.98);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
@@ -282,6 +302,27 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margi
   </div>
 </div></section>
 
+
+<section class="quiz" id="quiz"><div class="wrap quiz-wrap">
+  <div data-r>
+    <span class="tag">Test de 30 segundos</span>
+    <h2 style="margin-top:14px">¿Qué estrategia <span class="y">es para ti?</span></h2>
+    <p style="margin-top:18px;max-width:42ch">Responde 3 preguntas y descubre con cuál de las 9 estrategias de la masterclass te conviene empezar.</p>
+  </div>
+  <div class="qbox" data-r>
+    <div class="qprog"><i class="on"></i><i></i><i></i></div>
+    <div class="qstep on" data-q="cap"><small>PREGUNTA 1 DE 3</small><h3>¿Con cuánto capital cuentas hoy?</h3>
+      <button class="opt" data-v="bajo"><b>A</b>Menos de $5,000</button><button class="opt" data-v="medio"><b>B</b>Entre $5,000 y $30,000</button><button class="opt" data-v="alto"><b>C</b>Más de $30,000</button></div>
+    <div class="qstep" data-q="doc"><small>PREGUNTA 2 DE 3</small><h3>¿Cómo te identificas fiscalmente en EE. UU.?</h3>
+      <button class="opt" data-v="ssn"><b>A</b>Tengo Seguro Social (SSN)</button><button class="opt" data-v="itin"><b>B</b>Tengo ITIN o Tax ID</button><button class="opt" data-v="nada"><b>C</b>Todavía ninguno</button></div>
+    <div class="qstep" data-q="obj"><small>PREGUNTA 3 DE 3</small><h3>¿Qué buscas principalmente?</h3>
+      <button class="opt" data-v="mensual"><b>A</b>Un ingreso mensual</button><button class="opt" data-v="proyecto"><b>B</b>Ganancias por proyecto</button><button class="opt" data-v="patrimonio"><b>C</b>Construir patrimonio a largo plazo</button></div>
+    <div class="qstep qres" data-q="res"><small>TU PUNTO DE PARTIDA</small><h3 id="qName">Tax Lien</h3><p id="qWhy"></p><p class="note" id="qNote" hidden></p>
+      <p class="note">En la sesión uno a uno del acceso VIP, Paola revisa tu caso y arma contigo tu plan de acción.</p>
+      <div class="row"><a class="btn" href="#precios">Reservar mi lugar</a><button class="qback" id="qReset">Volver a empezar</button></div>
+      <p style="font-size:.75rem;color:var(--muted)">Resultado orientativo. No es asesoría financiera.</p></div>
+  </div>
+</div></section>
 <div class="ticker tilt rev"><div><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span><span>Empieza hoy mismo ★</span></div></div>
 <section class="start"><div class="wrap" data-r><h2>Empieza <span class="y">hoy mismo</span></h2></div></section>
 
@@ -371,5 +412,26 @@ footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margi
 
 <div class="sticky"><div><b>Desde $99</b><span>13 FEB · 12 PM · ZOOM</span></div><a class="btn" href="#precios">Reservar</a></div>
 <script src="common.js"></script>
+<script>
+(function(){var box=document.querySelector(".qbox");if(!box)return;var steps=[].slice.call(box.querySelectorAll(".qstep")),bars=[].slice.call(box.querySelectorAll(".qprog i")),ans={},i=0;
+var S={tax:["Tax Lien & Tax Deed","Puedes empezar con $1,000 a $2,000 comprando deuda de impuestos atrasados que paga intereses."],
+crowd:["Crowdfunding inmobiliario","Inviertes junto con otras personas en proyectos más grandes y compartes las ganancias."],
+s8:["Sección 8","Compras y rentas con apoyo del gobierno en el pago del alquiler, para generar un ingreso mensual."],
+flip:["Fix & Flip + BRRRR","Compras, remodelas y vendes o rentas. Ideal si buscas ganancias por proyecto."],
+remate:["Shadow Inventory & Remates","Propiedades fuera del mercado tradicional que pueden comprarse por debajo de su valor."],
+rehab:["Rehab Loan","Préstamos que pueden financiar hasta el 100% de la compra y la remodelación."],
+land:["Desarrollo de terrenos","Divides un terreno en lotes o construyes para vender, con visión de largo plazo."]};
+function pick(){var c=ans.cap,o=ans.obj;
+if(o==="mensual")return c==="bajo"?"rehab":"s8";
+if(o==="proyecto")return c==="bajo"?"remate":"flip";
+return c==="bajo"?"tax":c==="medio"?"crowd":"land"}
+function show(n){steps.forEach(function(s,k){s.classList.toggle("on",k===n)});bars.forEach(function(b,k){b.classList.toggle("on",k<=n)});i=n}
+box.addEventListener("click",function(e){var b=e.target.closest(".opt");if(!b)return;var q=b.closest(".qstep").dataset.q;ans[q]=b.dataset.v;
+if(i<2){show(i+1);return}
+var r=S[pick()];document.getElementById("qName").textContent=r[0];document.getElementById("qWhy").textContent=r[1];
+var n=document.getElementById("qNote");if(ans.doc!=="ssn"){n.hidden=false;n.textContent="Sin Seguro Social también se puede: el módulo de financiamiento con ITIN, Tax ID o W7 te explica qué necesitas para calificar."}else n.hidden=true;
+show(3)});
+document.getElementById("qReset").addEventListener("click",function(){ans={};show(0)})})();
+</script>
 </body>
 </html>

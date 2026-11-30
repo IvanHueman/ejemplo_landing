@@ -22,17 +22,17 @@ header p{max-width:62ch;color:var(--muted);margin:0}
 .prev{aspect-ratio:4/3;position:relative;overflow:hidden;display:grid;align-content:end;padding:22px}
 .prev img{position:absolute;right:0;bottom:0;height:100%;width:60%;object-fit:cover;object-position:top}
 .prev .t{position:relative;z-index:1;line-height:.9}
-.a .prev{background:linear-gradient(90deg,#08080A 45%,transparent),#08080A}
+.a .prev{background:radial-gradient(60% 60% at 10% 100%,rgba(255,95,109,.35),transparent 70%),#0A1424}
 .a .prev img{-webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%)}
-.a .t{font-family:"Playfair Display",serif;font-style:italic;font-size:2.6rem;color:#F3DE9C}
-.b .prev{background:#000}
+.a .t{font-family:"Playfair Display",serif;font-style:italic;font-size:2.6rem;background:linear-gradient(100deg,#FF5F6D,#FF8A5C 40%,#FFC371);-webkit-background-clip:text;background-clip:text;color:transparent}
+.b .prev{background:#041510}
 .b .prev img{-webkit-mask:linear-gradient(90deg,transparent,#000 40%);mask:linear-gradient(90deg,transparent,#000 40%)}
-.b .t{font-family:Anton,Impact,sans-serif;font-size:3.6rem;text-transform:uppercase;background:linear-gradient(180deg,#FFF4B8,#FFD84A 40%,#F7B500 72%,#E39B00);-webkit-background-clip:text;background-clip:text;color:transparent}
-.b .prev::before{content:"MASTERCLASS EN VIVO ★ 13 FEB 2027 ★ ZOOM ★";position:absolute;top:0;left:0;right:0;background:#FFC629;color:#000;font-family:Anton,sans-serif;font-size:.8rem;padding:5px 12px;white-space:nowrap;overflow:hidden}
-.c .prev{background:#F6F1E7}
-.c .prev img{width:42%;height:82%;right:22px;border-radius:999px 999px 0 0;box-shadow:0 0 0 1px rgba(176,138,62,.5)}
-.c .t{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2.8rem;color:#14110C}
-.c .t i{color:#B08A3E}
+.b .t{font-family:Anton,Impact,sans-serif;font-size:3.6rem;text-transform:uppercase;background:linear-gradient(180deg,#F4FFD0,#D4FF6A 40%,#B4F03A 72%,#86D61E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.b .prev::before{content:"MASTERCLASS EN VIVO ★ 13 FEB 2027 ★ ZOOM ★";position:absolute;top:0;left:0;right:0;background:#C4FF4D;color:#041510;font-family:Anton,sans-serif;font-size:.8rem;padding:5px 12px;white-space:nowrap;overflow:hidden}
+.c .prev{background:#F5EFE6}
+.c .prev img{width:42%;height:82%;right:22px;border-radius:999px 999px 0 0;box-shadow:0 0 0 1px rgba(192,96,58,.5);background:#1E2A22}
+.c .t{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2.8rem;color:#1E2A22}
+.c .t i{color:#C0603A}
 .body{padding:22px 22px 24px;display:grid;gap:10px;flex:1;align-content:start}
 .body h2{margin:0;font-size:1.3rem;color:var(--white)}
 .body h2 small{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
@@ -51,21 +51,21 @@ footer{padding-block:28px;border-top:1px solid var(--line);font-size:.8rem;color
 <header class="wrap">
   <div class="k">Masterclass · Invierte, Transforma y Gana</div>
   <h1>Tres direcciones de diseño para su nueva landing</h1>
-  <p>Las tres conservan el contenido y el orden de su maqueta. Cambia la personalidad visual. Ábranlas en computadora y en celular, y elijan la que mejor represente a Paola. También podemos combinar elementos de varias.</p>
+  <p>Las tres conservan el contenido y el orden de su maqueta. Cada una tiene su propia paleta y una herramienta interactiva distinta para que los visitantes participen, no solo lean. Ábranlas en computadora y en celular, y elijan la que mejor represente a Paola. También podemos combinar elementos de varias.</p>
 </header>
 <main class="wrap">
   <div class="grid">
     <a class="opt a" href="a.html">
       <div class="prev"><img src="img/paola-hero.jpg" alt=""><div class="t">Invierte.<br>Transforma.</div></div>
-      <div class="body"><h2><small>Propuesta A</small>Editorial Noir</h2><p>Cinematográfica y sobria, al estilo de los grandes eventos de desarrollo personal. Tipografía con serifa, fotos a sangre y mucho espacio.</p><div class="tags"><span>Elegante</span><span>Autoridad</span><span>Premium</span></div><span class="go">Ver propuesta A</span></div>
+      <div class="body"><h2><small>Propuesta A</small>Miami Dusk</h2><p>Azul medianoche y atardecer coral, como Miami al caer el sol. Editorial y cinematográfica. Incluye una <b>calculadora interactiva de la Regla del 70%</b>.</p><div class="tags"><span>Cinematográfica</span><span>Calculadora</span><span>Aspiracional</span></div><span class="go">Ver propuesta A</span></div>
     </a>
     <a class="opt b" href="b.html">
       <div class="prev"><img src="img/paola-proof.jpg" alt=""><div class="t">Invierte</div></div>
-      <div class="body"><h2><small>Propuesta B</small>Arena</h2><p>Alta energía, como un evento en vivo. El dorado de su maqueta al máximo, títulos enormes, franjas en movimiento y precios en forma de boleto.</p><div class="tags"><span>Impacto</span><span>Urgencia</span><span>Más cercana al PDF</span></div><span class="go">Ver propuesta B</span></div>
+      <div class="body"><h2><small>Propuesta B</small>Cashflow</h2><p>Verde bosque y lima eléctrico: dinero, crecimiento y energía de evento en vivo. Títulos enormes, boletos y un <b>quiz "¿Qué estrategia es para ti?"</b>.</p><div class="tags"><span>Impacto</span><span>Quiz</span><span>Urgencia</span></div><span class="go">Ver propuesta B</span></div>
     </a>
     <a class="opt c" href="c.html">
       <div class="prev"><img src="img/paola-why.jpg" alt=""><div class="t">Invierte,<br><i>transforma</i></div></div>
-      <div class="body"><h2><small>Propuesta C</small>Ivory Private</h2><p>Clara y refinada, como banca privada o una invitación de gala. Fondo marfil, oro viejo y fotos en marco de arco.</p><div class="tags"><span>Sofisticada</span><span>Confianza</span><span>Diferente</span></div><span class="go">Ver propuesta C</span></div>
+      <div class="body"><h2><small>Propuesta C</small>Casa Terracota</h2><p>Marfil, verde olivo y terracota: cálida como un hogar, refinada como una invitación. Arcos y un <b>explorador del temario</b> que filtra por tu situación.</p><div class="tags"><span>Cálida</span><span>Explorador</span><span>Confianza</span></div><span class="go">Ver propuesta C</span></div>
     </a>
   </div>
   <div class="base"><p>Versión base, hecha sobre la maqueta original, para comparar.</p><a href="base.html">Ver versión base →</a></div>

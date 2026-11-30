@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Propuesta A · Editorial Noir | Invierte, Transforma y Gana</title>
+<title>Propuesta A · Miami Dusk | Invierte, Transforma y Gana</title>
 <meta name="description" content="Masterclass en vivo de Paola Albán: invierte en bienes raíces en Estados Unidos. 13 de febrero de 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Manrope:wght@400;500;600;700;800&display=swap">
 <style>
-/* Editorial Noir: revista de lujo en negro. Serif grande, reglas doradas finas, fotos a sangre. */
+/* Miami Dusk: azul medianoche y atardecer coral. Serif editorial, fotos a sangre, calculadora interactiva. */
 :root{
-  --bg:#08080A; --bg2:#0E0E11; --card:#131317; --line:rgba(214,178,94,.25); --line2:rgba(255,255,255,.08);
-  --gold:#D6B25E; --gold2:#F3DE9C; --white:#fff; --text:#E5E7EB; --muted:#9A9AA3;
-  --metal:linear-gradient(100deg,#B8903C 0%,#F3DE9C 45%,#D6B25E 60%,#A8802E 100%);
+  --bg:#0A1424; --bg2:#0E1B30; --card:#13233C; --line:rgba(255,138,92,.3); --line2:rgba(255,255,255,.09);
+  --gold:#FF8A5C; --gold2:#FFC58A; --white:#fff; --text:#E3E8F2; --muted:#93A0B8;
+  --metal:linear-gradient(100deg,#FF5F6D 0%,#FF8A5C 40%,#FFC371 100%);
   --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
   color-scheme:dark;
 }
@@ -27,15 +27,36 @@ em{font-style:italic;font-weight:500;background:var(--metal);-webkit-background-
 .kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
 .num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1rem}
 section{padding-block:clamp(80px,11vw,140px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:58px;padding:0 34px;border-radius:999px;background:var(--metal);background-size:200% 100%;color:#111;font-weight:800;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:background-position .6s,transform .3s,box-shadow .3s;box-shadow:0 14px 40px -14px rgba(214,178,94,.7)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:58px;padding:0 34px;border-radius:999px;background:var(--metal);background-size:200% 100%;color:#1a0f0a;font-weight:800;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:background-position .6s,transform .3s,box-shadow .3s;box-shadow:0 14px 40px -14px rgba(255,138,92,.7)}
 .btn:hover{background-position:100% 0;transform:translateY(-2px)}
 .btn::after{content:"→";font-size:1.1rem;transition:transform .3s}.btn:hover::after{transform:translateX(4px)}
 .btn.ghost{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1px var(--gold)}
 :focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 
+
+/* calculadora 70% */
+.calc{background:linear-gradient(180deg,var(--bg2),var(--bg));border-block:1px solid var(--line2)}
+.calc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.calc-box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;gap:26px;box-shadow:0 40px 80px -40px rgba(255,95,109,.35)}
+.field label{display:flex;justify-content:space-between;font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.field output{font-family:var(--serif);font-size:1.5rem;color:var(--white);text-transform:none;letter-spacing:0}
+.field input{width:100%;margin-top:12px;accent-color:#FF8A5C;height:6px}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.result div{background:rgba(255,138,92,.08);border:1px solid var(--line);border-radius:14px;padding:18px}
+.result small{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.result b{display:block;font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;font-weight:700;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.result div:first-child{grid-column:1/-1}
+.bar{height:12px;border-radius:99px;overflow:hidden;display:flex;background:rgba(255,255,255,.06)}
+.bar i{display:block;height:100%;transition:width .4s}
+.bar .o{background:linear-gradient(90deg,#FF5F6D,#FF8A5C)}.bar .r{background:#5B7FB8}.bar .m{background:#FFC371}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.78rem;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.disc{font-size:.76rem;color:var(--muted);margin:0}
+@media(max-width:860px){.calc-grid{grid-template-columns:1fr;gap:40px}.calc-box{padding:24px}}
+
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
-.nav.solid{background:rgba(8,8,10,.85);backdrop-filter:blur(14px);border-color:var(--line2)}
+.nav.solid{background:rgba(10,20,36,.85);backdrop-filter:blur(14px);border-color:var(--line2)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .logo{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--gold2);text-decoration:none}
 .nav-cd{display:flex;gap:18px;font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -47,7 +68,7 @@ section{padding-block:clamp(80px,11vw,140px)}
 .hero-img{position:absolute;inset:0 0 0 38%;z-index:-2}
 .hero-img img{width:100%;height:100%;object-fit:cover;object-position:60% 15%;animation:kb 18s ease-out both}
 @keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--bg) 34%,rgba(8,8,10,.7) 55%,rgba(8,8,10,.1) 80%),linear-gradient(0deg,var(--bg),transparent 40%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(40% 50% at 20% 100%,rgba(255,95,109,.25),transparent 70%),linear-gradient(90deg,var(--bg) 34%,rgba(10,20,36,.7) 55%,rgba(10,20,36,.1) 80%),linear-gradient(0deg,var(--bg),transparent 40%)}
 .hero h1{font-size:clamp(4rem,11vw,9.5rem);font-weight:800;letter-spacing:-.02em;line-height:.9}
 .hero h1 em{display:block;font-weight:500}
 .hero .sub{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);color:var(--white);margin:18px 0 0;font-style:italic}
@@ -58,7 +79,7 @@ section{padding-block:clamp(80px,11vw,140px)}
 .hero-facts small{display:block;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 .hero-facts b{font-family:var(--serif);font-size:1.3rem;color:var(--white);font-weight:500}
 .actions{display:flex;flex-wrap:wrap;gap:14px}
-@media(max-width:820px){.hero{min-height:auto;padding-top:96px}.hero-img{inset:0 0 40% 0}.hero::before{background:linear-gradient(0deg,var(--bg) 45%,rgba(8,8,10,.4) 75%,rgba(8,8,10,.2))}.hero .wrap{padding-top:300px}.hero-facts div{padding-right:18px;margin-right:18px}}
+@media(max-width:820px){.hero{min-height:auto;padding-top:96px}.hero-img{inset:0 0 40% 0}.hero::before{background:linear-gradient(0deg,var(--bg) 45%,rgba(10,20,36,.4) 75%,rgba(10,20,36,.2))}.hero .wrap{padding-top:300px}.hero-facts div{padding-right:18px;margin-right:18px}}
 
 /* countdown */
 .cd-sec{padding-block:64px;border-block:1px solid var(--line2);background:var(--bg2)}
@@ -107,15 +128,15 @@ section{padding-block:clamp(80px,11vw,140px)}
 
 /* empieza */
 .start{position:relative;padding-block:clamp(120px,18vw,220px);text-align:center;overflow:hidden;isolation:isolate}
-.start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--bg),rgba(8,8,10,.55),var(--bg)),url(img/audiencia.jpg) center/cover;filter:grayscale(1)}
+.start::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--bg),rgba(10,20,36,.55),var(--bg)),url(img/audiencia.jpg) center/cover;filter:grayscale(1)}
 .start h2{font-size:clamp(3.4rem,9vw,7.5rem);font-weight:800}
 .start p{color:var(--text);margin:20px auto 34px;max-width:46ch}
 
 /* precios */
 .plans{display:grid;grid-template-columns:1fr 1.15fr;gap:0;max-width:1000px;margin:60px auto 0;border:1px solid var(--line)}
 .plan{padding:48px 44px;display:flex;flex-direction:column;gap:22px}
-.plan+.plan{border-left:1px solid var(--line);background:linear-gradient(160deg,rgba(214,178,94,.12),transparent 60%),var(--card);position:relative}
-.plan .tag{position:absolute;top:0;right:44px;transform:translateY(-50%);background:var(--metal);color:#111;font-size:.68rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.plan+.plan{border-left:1px solid var(--line);background:linear-gradient(160deg,rgba(255,138,92,.12),transparent 60%),var(--card);position:relative}
+.plan .tag{position:absolute;top:0;right:44px;transform:translateY(-50%);background:var(--metal);color:#1a0f0a;font-size:.68rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
 .plan h3{font-size:2rem}
 .plan .price{font-family:var(--serif);font-size:4.6rem;line-height:1;color:var(--white)}
 .plan .price sup{font-size:.4em;vertical-align:1.1em;margin-right:4px;color:var(--gold)}
@@ -135,7 +156,7 @@ section{padding-block:clamp(80px,11vw,140px)}
 .video{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border:0;padding:0;cursor:pointer;background:#000;width:100%}
 .video img{width:100%;height:100%;object-fit:cover;opacity:.75;transition:transform 1s,opacity .5s}
 .video:hover img{transform:scale(1.05);opacity:.9}
-.play{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:1px solid var(--gold2);display:grid;place-items:center;backdrop-filter:blur(6px);background:rgba(8,8,10,.35)}
+.play{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:1px solid var(--gold2);display:grid;place-items:center;backdrop-filter:blur(6px);background:rgba(10,20,36,.35)}
 .play::before{content:"";border-left:20px solid var(--gold2);border-block:13px solid transparent;margin-left:6px}
 .play::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid var(--line);animation:ring 2.4s ease-out infinite}
 @keyframes ring{from{transform:scale(.85);opacity:1}to{transform:scale(1.35);opacity:0}}
@@ -157,12 +178,12 @@ section{padding-block:clamp(80px,11vw,140px)}
 /* temario */
 .mods{margin-top:56px;border-top:1px solid var(--line)}
 .mod{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line2);transition:background .4s,padding .4s}
-.mod:hover{background:linear-gradient(90deg,rgba(214,178,94,.07),transparent);padding-left:14px}
+.mod:hover{background:linear-gradient(90deg,rgba(255,138,92,.07),transparent);padding-left:14px}
 .mod .num{font-size:1.6rem}
 .mod h3{font-size:1.6rem;font-weight:500}
 .mod p{margin:0;color:var(--muted)}
-.bonus{margin-top:36px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:36px 40px;border:1px solid var(--gold);background:linear-gradient(110deg,rgba(214,178,94,.16),transparent 70%)}
-.bonus .tag{font-size:.7rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#111;background:var(--metal);padding:8px 14px;border-radius:999px;white-space:nowrap}
+.bonus{margin-top:36px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:36px 40px;border:1px solid var(--gold);background:linear-gradient(110deg,rgba(255,138,92,.16),transparent 70%)}
+.bonus .tag{font-size:.7rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#1a0f0a;background:var(--metal);padding:8px 14px;border-radius:999px;white-space:nowrap}
 .bonus h3{font-size:1.8rem}.bonus p{margin:6px 0 0;color:var(--text)}
 @media(max-width:820px){.mod{grid-template-columns:52px 1fr;gap:6px 16px}.mod p{grid-column:2}.bonus{grid-template-columns:1fr;padding:28px}}
 
@@ -190,7 +211,7 @@ section{padding-block:clamp(80px,11vw,140px)}
 .tbd{font-style:normal;font-size:.72rem;color:#fbbf24;border:1px dashed rgba(251,191,36,.5);padding:1px 8px;border-radius:99px;margin-left:6px}
 
 /* cierre */
-.final{text-align:center;padding-block:clamp(100px,14vw,170px);background:radial-gradient(50% 70% at 50% 100%,rgba(214,178,94,.18),transparent 70%)}
+.final{text-align:center;padding-block:clamp(100px,14vw,170px);background:radial-gradient(50% 70% at 50% 100%,rgba(255,138,92,.18),transparent 70%)}
 .final h2{font-size:clamp(3rem,8vw,6.5rem);font-weight:800}
 .final .cd{justify-content:center;margin:44px 0}
 footer{border-top:1px solid var(--line2);padding-block:44px;font-size:.85rem;color:var(--muted)}
@@ -200,7 +221,7 @@ footer nav{display:flex;gap:24px;flex-wrap:wrap}footer a{text-decoration:none}fo
 .center{text-align:center}.center .kicker{justify-content:center}.center .kicker::after{content:"";width:36px;height:1px;background:var(--gold)}
 .sticky{display:none}
 @media(max-width:760px){.sticky{display:flex;position:fixed;z-index:60;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 10px 18px;border-radius:999px;background:rgba(19,19,23,.92);backdrop-filter:blur(12px);border:1px solid var(--line);transform:translateY(150%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.sticky.show{transform:none}.sticky b{color:var(--white);font-size:.95rem;display:block;line-height:1.2}.sticky span{font-size:.72rem;color:var(--muted)}.sticky .btn{height:46px;padding:0 20px;font-size:.72rem}.sticky .btn::after{display:none}footer{padding-bottom:110px}}
-.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);z-index:90;background:var(--white);color:#111;padding:12px 20px;border-radius:999px;font-size:.9rem;font-weight:600}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);z-index:90;background:var(--white);color:#1a0f0a;padding:12px 20px;border-radius:999px;font-size:.9rem;font-weight:600}
 
 /* entradas */
 .js [data-r]{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
@@ -297,6 +318,28 @@ footer nav{display:flex;gap:24px;flex-wrap:wrap}footer a{text-decoration:none}fo
   <button class="video" data-video data-r aria-label="Reproducir video"><img src="img/audiencia.jpg" alt=""><span class="play"></span><span class="cap">Un mensaje de Paola</span></button>
 </div></section>
 
+
+<section class="calc" id="calculadora"><div class="wrap calc-grid">
+  <div data-r>
+    <div class="kicker">Pruébalo ahora</div>
+    <h2 style="margin-top:18px">La <em>Regla del 70%</em>, en tus manos</h2>
+    <p style="margin-top:20px;max-width:46ch">Es una de las 9 estrategias de la masterclass. Mueve los valores y mira cuánto deberías ofrecer como máximo por una propiedad para que los números trabajen a tu favor.</p>
+    <p style="margin-top:14px;max-width:46ch;color:var(--muted)">En vivo, Paola te enseña a estimar cada número con casos reales.</p>
+    <a class="btn" href="#precios" style="margin-top:26px">Quiero aprender a calcularlo</a>
+  </div>
+  <div class="calc-box" data-r>
+    <div class="field"><label for="arv">Valor de venta después de remodelar <output id="arvO">$250,000</output></label><input id="arv" type="range" min="80000" max="900000" step="5000" value="250000"></div>
+    <div class="field"><label for="rep">Costo de remodelación <output id="repO">$40,000</output></label><input id="rep" type="range" min="0" max="250000" step="1000" value="40000"></div>
+    <div class="result">
+      <div><small>Tu oferta máxima</small><b id="offer">$135,000</b></div>
+      <div><small>Remodelación</small><b id="repR" style="font-size:1.6rem">$40,000</b></div>
+      <div><small>Margen para gastos y ganancia</small><b id="mar" style="font-size:1.6rem">$75,000</b></div>
+    </div>
+    <div class="bar" aria-hidden="true"><i class="o" id="bo"></i><i class="r" id="br"></i><i class="m" id="bm"></i></div>
+    <div class="legend"><span style="--c:#FF8A5C">Compra</span><span style="--c:#5B7FB8">Remodelación</span><span style="--c:#FFC371">Gastos y ganancia</span></div>
+    <p class="disc">Ejemplo ilustrativo. No es asesoría financiera.</p>
+  </div>
+</div></section>
 <section class="auth"><div class="wrap">
   <div class="auth-row">
     <div data-r><div class="kicker">Tu mentora</div><h2 style="margin-top:18px">Aprende de alguien <em>que ya lo hizo.</em></h2><p style="margin-top:20px;max-width:52ch">Más de dos décadas comprando, remodelando y vendiendo propiedades en Estados Unidos. Hoy lo enseña en español, para que no tengas que aprenderlo cometiendo errores.</p><a class="btn" href="#precios" style="margin-top:28px">Reservar mi lugar</a></div>
@@ -361,6 +404,15 @@ footer nav{display:flex;gap:24px;flex-wrap:wrap}footer a{text-decoration:none}fo
 <script src="common.js"></script>
 <script>
 (function(){var n=document.getElementById("nav");function f(){n.classList.toggle("solid",scrollY>40)}addEventListener("scroll",f,{passive:true});f()})();
+</script>
+<script>
+(function(){var a=document.getElementById("arv"),r=document.getElementById("rep");if(!a)return;
+var f=function(n){return "$"+Math.round(n).toLocaleString("en-US")};
+function u(){var v=+a.value,c=+r.value,o=Math.max(0,v*.7-c),m=v-o-c;
+document.getElementById("arvO").textContent=f(v);document.getElementById("repO").textContent=f(c);
+document.getElementById("offer").textContent=o>0?f(o):"No conviene";document.getElementById("repR").textContent=f(c);document.getElementById("mar").textContent=f(m);
+document.getElementById("bo").style.width=(o/v*100)+"%";document.getElementById("br").style.width=(Math.min(c,v)/v*100)+"%";document.getElementById("bm").style.width=(Math.max(0,m)/v*100)+"%"}
+a.addEventListener("input",u);r.addEventListener("input",u);u()})();
 </script>
 </body>
 </html>
