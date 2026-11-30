@@ -57,7 +57,7 @@
   if(bg&&!reduce)addEventListener("scroll",function(){var y=scrollY;if(y<900)bg.style.transform="translateY("+y*.25+"px) scale(1.05)"},{passive:true});
 
   /* Revelado al hacer scroll */
-  var groups=[".split .copy",".vsl",".sec-head",".card",".mod",".auth-photo",".auth-copy",".testi",".plan",".guarantee",".faq details",".final-copy",".final-photo"];
+  var groups=[".media-title",".split .copy",".vsl",".sec-head",".card",".mod",".auth-photo",".auth-copy",".testi",".plan",".guarantee",".faq details",".final-copy",".final-photo"];
   groups.forEach(function(sel){$(sel).forEach(function(el,i){el.setAttribute("data-r","");el.style.setProperty("--d",(i%6)*.07+"s")})});
   document.documentElement.classList.add("fx-on");
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1,rootMargin:"0px 0px -30px 0px"});

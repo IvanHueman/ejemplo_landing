@@ -353,3 +353,27 @@ h2{font-weight:400;font-size:clamp(2.3rem,5vw,3.8rem)}
 .hero-photo img{object-position:center top}
 .auth-photo img,.final-photo,.temario-img,.why-head img{-webkit-mask:radial-gradient(ellipse 72% 80% at 50% 38%,#000 55%,transparent 100%);mask:radial-gradient(ellipse 72% 80% at 50% 38%,#000 55%,transparent 100%);border-radius:0}
 .logos img.logo-gold{height:64px}
+
+/* ===== Orden PDF: contador y medios ===== */
+.hero{padding-bottom:clamp(40px,6vw,72px)}
+.count-band{padding-block:48px 44px;text-align:center;background:#000;border-top:1px solid var(--border)}
+.count-band .wrap{display:grid;justify-items:center;gap:22px}
+.count-title{font-size:.85rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--white)}
+.countdown.big{gap:clamp(10px,2.5vw,22px)}
+.countdown.big div{width:clamp(74px,18vw,120px);padding:18px 0 12px;border-radius:10px}
+.countdown.big b{font-size:clamp(2.6rem,7vw,4.2rem)}
+.count-tag{font-size:.78rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.count-tag i{font-style:normal;color:var(--muted);margin:0 6px}
+.media-band{padding-block:56px 64px;background:radial-gradient(60% 80% at 50% 60%,#16130a,#000 70%);border-block:1px solid var(--border);overflow:hidden;text-align:center}
+.media-title{font-size:clamp(1.8rem,4.2vw,2.8rem);margin:0 auto 44px;padding-inline:20px}
+.marquee{-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;align-items:center;width:max-content;animation:marquee 26s linear infinite}
+.marquee-track .dup{display:flex;align-items:center}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee img{height:72px;width:auto;margin:0 clamp(32px,5vw,64px);object-fit:contain;opacity:.9;filter:grayscale(1) brightness(1.35);transition:filter .3s,opacity .3s}
+.marquee img.logo-gold{height:150px;filter:drop-shadow(0 0 30px rgba(255,198,41,.35));opacity:1}
+.marquee img:hover{filter:none;opacity:1}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(max-width:700px){.marquee img{height:44px;margin:0 26px}.marquee img.logo-gold{height:96px}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation-duration:80s}}
+.marquee img{mix-blend-mode:screen}
